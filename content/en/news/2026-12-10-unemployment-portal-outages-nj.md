@@ -1,7 +1,7 @@
 ---
 title: "New Jersey unemployment application portal down; phone filing open"
 date: 2026-12-10T16:00:00-05:00
-updated: 2026-12-10T20:00:00-05:00
+updated: 2026-12-11T10:00:00-05:00
 category: jobs
 summary: "New Jersey is taking new and reopened unemployment claims by phone during an application outage. Weekly certification is still available online."
 source: "New Jersey Division of Unemployment Insurance"
@@ -20,7 +20,7 @@ New Jersey's online application portal for unemployment insurance was unavailabl
 
 ## Which New Jersey service should you use?
 
-- **To file, reopen a claim or update your information:** The department directs callers with a New Jersey area code to **732-761-2020**. Use **888-795-6672** only if calling from a non-New Jersey area code. Check the [latest notice on the department's homepage](https://www.nj.gov/labor/myunemployment/) for current hours.
+- **To file, reopen a claim or update your information:** The department directs callers with a New Jersey area code to **732-761-2020**. Use **888-795-6672** only if calling from a non-New Jersey area code. Phone filing is available from 7:30 a.m. to 6 p.m. Eastern every day, including Saturday and Sunday. Check the [latest notice on the department's homepage](https://www.nj.gov/labor/myunemployment/) for current hours.
 - **To certify for weekly benefits:** Use the **Certify for weekly benefits** link on the department's homepage. This is how existing claimants confirm that they remain eligible for benefits that week. It does not start a new application.
 
 The phone number to use depends on your phone's area code, not your location when you call. Do not assume weekly certification is down because the application page does not open. The state's notice did not give a time for the application portal to come back.
@@ -29,7 +29,7 @@ The phone number to use depends on your phone's area code, not your location whe
 
 [New Jersey's labor department](https://www.nj.gov/labor/lwdhome/press/2026/20261210_cybersecurity_incident.shtml) said it took some systems offline on December 2 after a cybersecurity incident. The department notified 112 people whose personal information was compromised and sent them information on freezing and monitoring their credit reports. The department said it found no bank account information was exposed.
 
-The state restored its system for reviewing eligibility for unemployment claims on December 9 in the evening. That is separate from the new application portal. Phone filing is available seven days a week, from 7:30 a.m. to 6 p.m. Eastern. People applying for temporary disability or family leave insurance can submit paper applications by mail or fax.
+The state restored its system for reviewing eligibility for unemployment claims on December 9 in the evening. That is separate from the new application portal. People applying for temporary disability or family leave insurance can submit paper applications by mail or fax.
 
 ## Outages also reported in Maryland and Wisconsin
 
