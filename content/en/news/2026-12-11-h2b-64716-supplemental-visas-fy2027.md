@@ -1,8 +1,9 @@
 ---
-title: "H-2B: DHS adds 64,716 seasonal worker visas for fiscal 2027"
+title: "Nepal not on U.S. list for up to 64,716 extra H-2B visas"
 date: 2026-12-11T07:25:00-05:00
+updated: 2026-12-11T08:00:00-05:00
 category: jobs
-summary: "DHS and the Labor Department are making up to 64,716 extra H-2B visas available. Employers can file now for the first 22,000, reserved for returning workers."
+summary: "The supplemental seasonal worker visas are limited to nationals of 79 countries. The rule does not add a Nepal restriction to the regular H-2B cap."
 source: "Federal Register: H-2B FY2027 temporary final rule (2026-25257)"
 sourceUrl: "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the"
 image: /images/2026-12-11-h2b-64716-supplemental-visas-fy2027.png
@@ -27,7 +28,7 @@ A "returning worker" is someone who was issued an H-2B visa or held H-2B status 
 
 ## Which countries?
 
-The extra visas are limited to nationals of designated countries, and the rule says there is no waiver. The list covers 79 countries. Ten countries on the fiscal 2024 H-2B eligible list were dropped: Fiji, Grenada, Haiti, Mauritius, Mongolia, Mozambique, Nicaragua, Papua New Guinea, Tuvalu and Vanuatu. Check the official table in the Federal Register to confirm whether a worker's country is included.
+The extra visas are limited to nationals of designated countries, and the rule says there is no waiver. The list covers 79 countries. Ten countries on the fiscal 2024 H-2B eligible list were dropped: Fiji, Grenada, Haiti, Mauritius, Mongolia, Mozambique, Nicaragua, Papua New Guinea, Tuvalu and Vanuatu. Nepal is not on the [official list](https://public-inspection.federalregister.gov/2026-25257.pdf#page=49). Nepali nationality does not qualify for any of the three supplemental allocations, even for returning workers. This rule does not add a Nepal restriction to the regular H-2B cap or cancel existing visas.
 
 ## What employers must do
 
