@@ -1,10 +1,11 @@
 ---
 title: "U.S. proposes immigration status checks for Head Start enrollment"
 date: 2026-12-11T00:00:00-05:00
+updated: 2026-12-11T21:51-05:00
 category: immigration
 summary: "The proposal would require status checks for a child and at least one parent or guardian at new enrollment. It is not a final rule."
 source: "Federal Register: Proposed Head Start rule"
-sourceUrl: "https://public-inspection.federalregister.gov/2026-25211.pdf"
+sourceUrl: "https://www.federalregister.gov/d/2026-25211"
 source1: "Federal Register: Separate final rule on Head Start standards"
 sourceUrl1: "https://public-inspection.federalregister.gov/2026-25172.pdf"
 image: "/images/2026-12-11-head-start-immigration-enrollment-proposal.jpg"
@@ -27,7 +28,9 @@ Pregnant applicants for Early Head Start would also face a status check under th
 
 The proposal is written to apply to new enrollment going forward. It does not order the immediate removal of already-enrolled children. HHS says enforcement would depend on the availability of the verification system and applicable court injunctions.
 
-The Federal Register's public-inspection copy lists December 11 as the scheduled publication date and gives the public 30 days after publication to comment. A separate final rule changes other Head Start standards, but it does not change eligibility based on immigration status.
+The proposal was published December 11. The public can [submit comments on Regulations.gov](https://www.regulations.gov/commenton/ACF_FRDOC_0001-0179) through **January 11, 2027**, under docket **ACF-2026-0958**. Comments and submitter names may be public, so avoid including private details in your comment.
+
+A separate final rule changes other Head Start standards, but it does not change eligibility based on immigration status.
 
 *This story is for general information and is not legal advice. Consult an immigration attorney or accredited representative about your own case.*
 
