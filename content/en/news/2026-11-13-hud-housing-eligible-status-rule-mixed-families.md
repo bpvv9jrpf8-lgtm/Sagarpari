@@ -13,7 +13,10 @@ imageAlt: "Apartment building, house key, passport and a magnifying glass over d
 imageCredit: "Illustration: SagarPari graphic"
 author: "SagarPari Desk"
 draft: false
+updated: 2026-12-12T12:06:00-05:00
 ---
+
+**December 12 update:** A federal judge postponed the new rule’s effective date. [Read our coverage of the court order](/en/news/court-pauses-hud-mixed-status-housing-rule/).
 
 The U.S. Department of Housing and Urban Development (HUD) has finalized a rule requiring everyone who applies for or lives in HUD-assisted housing to verify U.S. citizenship or eligible immigration status. The rule, titled "Verification of Eligible Status," was published in the Federal Register on November 12.
 
@@ -30,7 +33,7 @@ HUD said an audit found nearly 200,000 tenants with incomplete or unknown eligib
 
 ## When does it take effect?
 
-HUD's announcement does not give an effective date. CBS News reports that the rule is scheduled to take effect on **December 14**.
+The rule was originally scheduled to take effect **December 14**. A federal judge postponed that date.
 
 ## What it means for mixed-status families
 
