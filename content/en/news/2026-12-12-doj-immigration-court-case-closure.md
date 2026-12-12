@@ -1,5 +1,6 @@
 ---
 date: 2026-12-12T04:02-05:00
+updated: 2026-12-12T09:58-05:00
 draft: false
 title: "U.S. attorney general clarifies limits on closing removal cases"
 summary: "A new decision says immigration judges cannot pause or end removal cases based on their general authority alone. It is not a removal order."
@@ -30,6 +31,12 @@ The December decision clarifies that the vacated rule cannot be used to terminat
 ## What this does not do
 
 The decision does not order anyone’s automatic removal or automatically put every paused case back on the calendar. What applies to any individual case depends on the stage of the proceedings and the applicable law and court orders.
+
+## For New York City residents
+
+The city's [immigration legal support hotline](https://www.nyc.gov/site/immigrants/legal-resources/moia-immigration-legal-support-hotline.page) offers free, confidential information and referrals. Call **800-354-0365**, or dial NYC 311 and say “Immigration Legal.” You can ask for a Nepali interpreter.
+
+The hotline is open Monday through Friday from 9 a.m. to 8 p.m. and Saturday and Sunday from 9 a.m. to 5 p.m. Eastern time. It does not book appointments or guarantee representation. See the city's [Nepali-language flyer](https://www.nyc.gov/assets/immigrants/downloads/pdf/moia_legal_support_hotline_nepali.pdf).
 
 *This story is for general information and is not legal advice. Consult an immigration attorney or accredited representative about your own case.*
 
