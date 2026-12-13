@@ -2,7 +2,7 @@
 title: "Nepal’s RPP adopts statute for 199-member central committee"
 date: 2026-12-12T08:00:00-05:00
 category: nepal
-summary: "Nepal’s RPP convention adopted a party statute creating a 199-member central committee. The leadership election process is due to start Sunday."
+summary: "Nepal’s RPP adopted a statute for a 199-member central committee. Rajendra Lingden and Gyanendra Shahi filed for chair, with voting scheduled for Monday."
 source: "Khabarhub: Convention opening"
 sourceUrl: "https://english.khabarhub.com/2026/12/579025/"
 source1: "Onlinekhabar: Party spokesperson confirms passage"
@@ -13,7 +13,7 @@ imageCredit: "Archive photo: Aajako Press / Wikimedia Commons (CC BY 3.0, 2022)"
 author: "SagarPari Desk"
 draft: false
 ne: rpp-eighth-convention-opens
-updated: 2026-12-12T20:00-05:00
+updated: 2026-12-13T07:58:39-05:00
 ---
 
 Nepal’s Rastriya Prajatantra Party, or RPP, opened its eighth central convention at Khulamanch in Kathmandu on Saturday. The gathering is due to run through Monday, December 14. Delegates are expected to choose a new leadership team and discuss the party’s future platform and governing rules. Saturday’s opening did not produce an election result.
@@ -32,10 +32,10 @@ Shahi challenged the closed session’s procedure and called for the party to re
 
 At the opening, Lingden urged delegates to review his five years in office and plan the party’s future rather than focusing solely on who would be its next chair, [ABC Nepal reported](https://abcnews.com.np/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%B5%E0%A5%87%E0%A4%B6%E0%A4%A8%E0%A4%B2%E0%A4%BE%E0%A4%88-%E0%A4%A8%E0%A5%87%E0%A4%A4%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%AA%E0%A4%B0%E0%A4%BF/).
 
-## The leadership vote is still ahead
+## Lingden and Shahi file to run for chair
 
-The party plans to fill 149 elected central positions, including the chair. Dainik Nepal reported that incumbent Lingden and Gyanendra Shahi were expected to compete for the top post. That is a prospective contest, not a result.
+Incumbent Rajendra Lingden and Gyanendra Shahi filed for party chair on Sunday, [Kharibot reported](https://kharibot.com/news-details/204875/2026-12-13). The [election committee’s published schedule](https://www.onlinekhabar.com/2026/12/2076228/rpp-general-convention-voting-for-new-leadership-tomorrow) lists voting for Monday, December 14, at 7:30 a.m. Nepal time. The filings do not establish an election result; no winner has been announced.
 
-Lingden became chair in 2021 after defeating Kamal Thapa at the [previous convention](https://sagarpari.com/news/rpp-convention-four-contenders-lingden/). The next developments to watch are the discussion of the political report and the final candidate list.
+The party plans to fill 149 elected central positions, including the chair. Lingden became chair in 2021 after [defeating Kamal Thapa](https://sagarpari.com/news/rpp-convention-four-contenders-lingden/).
 
 *[Archive photo: Aajako Press / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rajendra_Prasad_Lingden_cropped.png), 2022, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Re-encoded for web delivery.*
