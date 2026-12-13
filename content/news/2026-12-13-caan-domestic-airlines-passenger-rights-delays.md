@@ -1,8 +1,9 @@
 ---
-title: "नेपालमा उडान २ घण्टाभन्दा ढिला भए खाजा, रद्द भए पूरा रकम फिर्ता"
+title: "आन्तरिक उडान २ घण्टा वा बढी ढिला भए खाजा वा खाना दिन निर्देशन"
 date: 2026-12-13T11:10:00-05:00
+updated: 2026-12-13T11:56:38-05:00
 category: nepal
-summary: "नागरिक उड्डयन प्राधिकरणले आन्तरिक एयरलाइन्सलाई २ घण्टाभन्दा बढी ढिलाइमा खाजा–खाना, उडान रद्द भए पूरा रकम फिर्ता वा वैकल्पिक उडान दिन निर्देशन दियो।"
+summary: "उडान २ घण्टा वा बढी ढिला भए खाजा वा खाना दिने र ढिलो गरी रद्दको सूचना दिए पूरा रकम वा अर्को उडान रोज्न दिने व्यवस्था छ।"
 source: "The Kathmandu Post — Domestic airlines ordered to provide meals for long delays, full refunds for cancellations"
 sourceUrl: "https://kathmandupost.com/national/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations"
 source1: "Onlinekhabar English — Airlines responsible for managing passengers if flights are cancelled or diverted"
@@ -11,7 +12,7 @@ source2: "Nepal News — Low visibility disrupts flights at TIA"
 sourceUrl2: "https://english.nepalnews.com/s/travel-tourism/low-visibility-disrupts-flights-at-tia/"
 image: "/images/tia-airport-commons.png"
 imageAlt: "त्रिभुवन अन्तर्राष्ट्रिय विमानस्थल, काठमाडौं"
-imageCredit: "तस्बिर: Bijay Chaurasia / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "अभिलेख तस्बिर: Bijay Chaurasia / Wikimedia Commons (CC BY-SA 4.0)"
 author: "सागरपारि डेस्क"
 draft: false
 ---
@@ -19,6 +20,8 @@ draft: false
 नेपालमा आन्तरिक उडान ढिला हुँदा, रद्द हुँदा वा अर्को विमानस्थलमा मोडिँदा यात्रुले अब एयरलाइन्सबाट के–के सुविधा पाउनुपर्छ भन्ने स्पष्ट नियम आएको छ। नेपाल नागरिक उड्डयन प्राधिकरण (CAAN) ले डिसेम्बर ११ (शुक्रबार) मा सबै आन्तरिक एयरलाइन्सलाई यात्रु अधिकारसम्बन्धी निर्देशन जारी गरेको द काठमाडौं पोस्ट र अनलाइनखबरले आइतबार रिपोर्ट गरेका छन्।
 
 जाडो बिदामा अमेरिकाबाट नेपाल गएर पोखरा, भैरहवा, विराटनगर वा नेपालगञ्जजस्ता ठाउँमा आन्तरिक उडान गर्ने नेपालीका लागि पनि यो जानकारी काम लाग्ने छ। आइतबार बिहान पनि काठमाडौंमा कम दृश्यताका कारण सुर्खेत जाने एउटा उडान नेपालगञ्ज मोडिएको र पोखराका दुई उडान रद्द भएको नेपाल न्युजले जनाएको छ।
+
+[प्राधिकरणको सार्वजनिक विज्ञप्ति](https://api.noticepark.com.np/media/notice_media/1200cabd-a643-43ce-8f52-01ee1b0e61c4.pdf) ले दुई घण्टा वा बढी ढिलाइमा पर्खाइअनुसार सहायता, वैकल्पिक उडान वा नयाँ टिकटको व्यवस्था गर्न भनेको छ। पूरा रकम वा अर्को उडान रोज्न पाउने तलको प्रावधान चेक–इन खुल्नुभन्दा एक घण्टाभन्दा कम समयअघि रद्दको सूचना दिइएको अवस्थाबारे हो।
 
 ## के छ निर्देशनमा?
 
