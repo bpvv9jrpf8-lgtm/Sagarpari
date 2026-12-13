@@ -1,6 +1,7 @@
 ---
 title: "World Cup Qualifier Play-off: Nepal beat Jersey by three wickets"
 date: 2026-12-12T19:10:00-05:00
+updated: 2026-12-12T23:57:01-05:00
 category: nepal
 summary: "Nepal beat Jersey by three wickets for a third straight win at the Cricket World Cup Qualifier Play-off, with fifties from Rohit Paudel and Basir Ahmad."
 source: "The Kathmandu Post — Nepal defeat Jersey by three wickets"
@@ -41,4 +42,4 @@ The eight teams in the Play-off each play one another once, and **the top four a
 
 The Kathmandu Post wrote that Nepal look likely to make the World Cup Qualifier in South Africa and Namibia next year, but qualification is not yet officially confirmed.
 
-For fans in the US: Nepal is 10 hours 45 minutes ahead of US Eastern Time, so a daytime match in Nepal falls on the previous night in the US.
+**Nepal next play Canada** in Kirtipur on Monday, December 14 at 9 a.m. Nepal time (Sunday, December 13 at 10:15 p.m. ET), according to the [ICC fixture guide](https://www.icc-cricket.com/news/cricket-world-cup-qualifier-playoff-all-you-need-to-know) and [Willow scorecard](https://www.willow.tv/live-cricket-scorecard/178323/nep-vs-can-17th-match-icc-cricket-world-cup-qualifier-play-off-2026).
