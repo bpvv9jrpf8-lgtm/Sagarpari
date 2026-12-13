@@ -1,6 +1,7 @@
 ---
 title: "Federal offices close Dec. 24: what it means for USCIS appointments"
 date: 2026-12-12T21:10-05:00
+updated: 2026-12-12T23:57:01-05:00
 category: immigration
 summary: "A Trump order closes federal agencies on Dec. 24, 2026. If you have a USCIS, immigration court or consulate appointment that day, watch for notices."
 source: "The White House: Executive order closing federal agencies on December 24, 2026"
@@ -32,8 +33,9 @@ USCIS is part of the Department of Homeland Security, the immigration courts (EO
 
 If you have a **USCIS interview, biometrics appointment, naturalization oath ceremony, immigration court hearing** or **consular visa interview** on December 24:
 
-- Keep checking the agency's website, your email and your online account. Any new date or instructions are likely to come through those channels.
-- Don't assume your appointment is canceled until you receive a notice.
+- For a USCIS appointment, check [USCIS Office Closings](https://www.uscis.gov/about-us/uscis-office-closings) for your location and read your appointment notice.
+- For an immigration court hearing, check [EOIR’s court operational status](https://www.justice.gov/eoir/immigration-court-operational-status). EOIR says [your hearing notice is the official source for your case](https://www.justice.gov/eoir/check-case-status).
+- For a visa interview, check notices from the embassy or consulate handling your appointment. Don’t assume the order by itself cancels your appointment.
 - If a filing or appeal deadline falls on December 24, ask your attorney well in advance how the deadline will be counted. Filing early, if possible, is the safest choice.
 
 Nepalis who work for the federal government will get the day off with pay, unless their agency calls them in to work.
