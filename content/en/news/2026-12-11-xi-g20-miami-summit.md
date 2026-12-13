@@ -1,0 +1,35 @@
+---
+title: "Xi arrives in Miami for G20; local travel delays expected"
+date: 2026-12-11T03:35:00-05:00
+updated: 2026-12-13T16:05:44-05:00
+category: trending
+summary: "Chinese President Xi Jinping arrived Sunday. Leaders meet December 14 and 15, and Miami-Dade County advises travelers to allow extra time."
+source: "Xinhua on China’s government portal: Xi arrives in Miami"
+sourceUrl: "https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html"
+source1: "Miami-Dade County: Summit dates and traveler updates"
+sourceUrl1: "https://www.miamidade.gov/g20/"
+source2: "Reuters: Trump to host Xi for dinner Tuesday"
+sourceUrl2: "https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/"
+image: /images/2026-12-11-xi-g20-miami-summit.png
+imageAlt: "Miami skyline across Biscayne Bay, photographed in April 2025"
+imageCredit: "Archive photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons (CC0, 2025)"
+author: "SagarPari Desk"
+ne: xi-g20-miami-summit
+draft: false
+---
+
+Chinese President **Xi Jinping** arrived in Miami, Florida, on Sunday, December 13, for the G20 leaders’ summit. [Xinhua confirmed his arrival on China’s government portal](https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html). [AFP also reported the arrival](https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340).
+
+China’s foreign ministry had [announced December 13 to 16](https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261211_12077755.html) for Xi’s visit. The leaders’ meetings themselves are scheduled for **Monday, December 14, and Tuesday, December 15**, in Doral, [Miami-Dade County says](https://www.miamidade.gov/g20/).
+
+## Trump and Xi are scheduled to meet Tuesday
+
+The White House said President Donald Trump would host Xi for a separate dinner Tuesday evening, [Reuters reported](https://www.reuters.com/world/us/trump-host-xi-for-dinner-end-g20-summit-2026-12-12/). The leaders are expected to discuss whether to extend their trade truce, currently due to expire January 10, Reuters said. The scheduled dinner is not an announcement of an extension.
+
+The main G20 talks bring together representatives of major economies and regional institutions to discuss growth, financial stability and international cooperation.
+
+## If you’re traveling through Miami
+
+Miami-Dade County says road and transit delays can continue through December 16. Allow extra time for trips to Doral, downtown Miami or Miami International Airport, especially on Monday and Tuesday. Check your airline before leaving for the airport and consult the [county’s travel updates](https://www.miamidade.gov/g20/) before setting out.
+
+[Archive photo: Wilfredo Rodríguez (Wilfredor) / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Miami,_Florida,_Skyline_2.jpg), April 2025, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Cropped and resized for the web; the photo does not show the summit.
