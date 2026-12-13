@@ -1,8 +1,9 @@
 ---
-title: "Nepal flights: meals after 2-hour delays, full refunds on cancellations"
+title: "Nepal directs domestic airlines to help after delays of 2 hours"
 date: 2026-12-13T11:10:00-05:00
+updated: 2026-12-13T11:56:38-05:00
 category: nepal
-summary: "Nepal's aviation regulator ordered domestic airlines to serve meals on delays over 2 hours and offer full refunds or another flight when they cancel."
+summary: "Nepal’s aviation regulator directed airlines to provide food after delays of two hours or more and a refund or rebooking for short-notice cancellations."
 source: "The Kathmandu Post — Domestic airlines ordered to provide meals for long delays, full refunds for cancellations"
 sourceUrl: "https://kathmandupost.com/national/2026/12/13/domestic-airlines-ordered-to-provide-meals-for-long-delays-full-refunds-for-cancellations"
 source1: "Onlinekhabar English — Airlines responsible for managing passengers if flights are cancelled or diverted"
@@ -11,7 +12,7 @@ source2: "Nepal News — Low visibility disrupts flights at TIA"
 sourceUrl2: "https://english.nepalnews.com/s/travel-tourism/low-visibility-disrupts-flights-at-tia/"
 image: "/images/tia-airport-commons.png"
 imageAlt: "Tribhuvan International Airport, Kathmandu"
-imageCredit: "Photo: Bijay Chaurasia / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "Archive photo: Bijay Chaurasia / Wikimedia Commons (CC BY-SA 4.0)"
 author: "SagarPari Desk"
 ne: caan-domestic-airlines-passenger-rights-delays
 draft: false
@@ -20,6 +21,8 @@ draft: false
 Passengers on domestic flights in Nepal now have clearer rights when a flight is delayed, cancelled or diverted. The Civil Aviation Authority of Nepal (CAAN) issued a passenger-rights directive to all domestic airlines on Friday, December 11, The Kathmandu Post and Onlinekhabar reported on Sunday.
 
 If you are flying home from the US for the winter holidays and plan to take a domestic flight to Pokhara, Bhairahawa, Biratnagar or Nepalgunj, these rules apply to you. Fog is already disrupting flights: on Sunday morning, low visibility in Kathmandu forced a flight to Surkhet to divert to Nepalgunj, and two Pokhara flights were cancelled, according to Nepal News.
+
+[CAAN’s public statement](https://api.noticepark.com.np/media/notice_media/1200cabd-a643-43ce-8f52-01ee1b0e61c4.pdf) calls for assistance, an alternative flight or rebooking based on the wait when a delay reaches two hours. The specific choice of a full refund or another flight described below applies when cancellation notice comes less than an hour before check-in opens.
 
 ## What the directive says
 

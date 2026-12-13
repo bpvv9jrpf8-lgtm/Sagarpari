@@ -1,6 +1,7 @@
 ---
 title: "Nepal opposition meets President, sets Monday deadline on parliament"
 date: 2026-12-09T05:10:00-05:00
+updated: 2026-12-13T11:56:38-05:00
 category: nepal
 summary: "Nepal's opposition leaders met Speaker Aryal and President Paudel on Wednesday. If parliament isn't called by Monday, they plan a written demand under Article 93(3)."
 source: "Ratopati — Opposition Parties Prepare to Petition President if Parliament Not Convened (Dec. 9, 2026)"
@@ -16,6 +17,8 @@ author: SagarPari Desk
 draft: false
 ne: opposition-meets-speaker-president-monday-deadline
 ---
+
+**December 13 update:** Opposition parties have begun collecting signatures for a written request asking the President to call a House session. They plan to raise floods and disaster response, the problems facing people without secure housing, press freedom and ordinances. A Nepali Congress whip [told Onlinekhabar](https://english.onlinekhabar.com/opposition-parties-finalise-agenda-for-petition-seeking-special-parliamentary-session.html) they aim to finish collecting signatures by Monday. Under [Article 93(3)](https://lawcommission.gov.np/content/13437/nepal-s-constitution/), at least 69 members of the 275-seat House are needed. The five opposition parties [hold 92 seats](https://kathmandupost.com/politics/2026/12/13/opposition-launches-signature-drive-to-summon-house-session); that is not a count of signatures collected. No filing of the request or date for a session has been confirmed.
 
 Opposition leaders in Nepal, who have been pressing for parliament to be called back into session, met Speaker Dol Prasad Aryal and President Ramchandra Paudel separately on Wednesday, December 9. If the government does not convene a session by next Monday, they are preparing to submit a written demand to the President under Article 93(3) of the constitution.
 
