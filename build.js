@@ -236,6 +236,36 @@ const crumbs = (items) => ({
 });
 const readMins = (p) => Math.max(1, Math.round(p.html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length / 180));
 
+// Direct sponsorship is separate from programmatic advertising.
+function homepageSponsor(config) {
+  if (!config || config.enabled !== true) return "";
+  const name = typeof config.name === "string" ? config.name.trim() : "";
+  const description = typeof config.description === "string" ? config.description.trim() : "";
+  let url;
+  try { url = new URL(config.url); } catch { throw new Error("homepageSponsor.url must be a valid HTTPS URL"); }
+  if (url.protocol !== "https:" || url.username || url.password) {
+    throw new Error("homepageSponsor.url must be an HTTPS URL without credentials");
+  }
+  if (!name || name.length > 100 || !description || description.length > 240) {
+    throw new Error("homepageSponsor needs a name (1–100 characters) and description (1–240 characters)");
+  }
+  const logo = config.logo || "";
+  if (logo && (typeof logo !== "string" || !/^\/sponsors\/[A-Za-z0-9_-]+\.(?:png|webp|jpe?g)$/.test(logo) ||
+      !fs.existsSync(path.join(ROOT, "static", logo)))) {
+    throw new Error("homepageSponsor.logo must be an existing local image under /sponsors/");
+  }
+
+  return `<aside class="home-sponsor" aria-labelledby="home-sponsor-title">
+    <div class="home-sponsor__copy">
+      <p class="home-sponsor__label">प्रायोजित</p>
+      <h2 id="home-sponsor-title">${esc(name)}</h2>
+      <p>${esc(description)}</p>
+      <a href="${esc(url.href)}" rel="sponsored">वेबसाइट हेर्नुहोस्<span class="sr">: ${esc(name)}</span></a>
+    </div>
+    ${logo ? `<img src="${esc(logo)}" alt="" width="88" height="88" loading="lazy" decoding="async">` : ""}
+  </aside>`;
+}
+
 // ---------- build ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 copyDir(path.join(ROOT, "static"), OUT);
@@ -426,7 +456,7 @@ ${body}
           <h2 id="latest-h" class="section-h">${L.latest}</h2>
           ${latest.length ? `<ol class="headline-list">${latest.map(headlineItem).join("")}</ol>` : `<p class="muted">${L.moreSoon}</p>`}
         </aside>
-      </section>
+      </section>${L.lang === "ne" && site.homepageSponsor?.enabled === true ? "\n      " + homepageSponsor(site.homepageSponsor) : ""}
       ${blocks
         .map(
           ({ c, list }) => `<section class="block" style="--c:${c.color}">

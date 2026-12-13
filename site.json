@@ -3,6 +3,7 @@
   "url": "https://sagarpari.com",
   "tagline": "अमेरिकामा बस्ने नेपालीका लागि खबर",
   "description": "अमेरिकामा बस्ने नेपालीका लागि अध्यागमन, रोजगारी, पैसा, समुदाय र नेपालका मुख्य खबर — सरल नेपालीमा, आधिकारिक स्रोतसहित।",
+  "homepageSponsor": { "enabled": false },
   "categories": [
     {
       "slug": "immigration",

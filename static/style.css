@@ -178,3 +178,14 @@ main.wrap{padding-top:28px;padding-bottom:56px;min-height:50vh}
 .lang-switch:hover{background:var(--ocean);color:#fff}
 .twin-note{margin:.5rem 0 0;font-weight:600}
 .twin-note a{color:var(--ocean)}
+
+
+/* Separately labeled direct sponsorship on the Nepali homepage. */
+.home-sponsor{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 32px;padding:16px 20px;border:1px solid var(--line);border-left:4px solid var(--ocean-2);border-radius:6px;background:var(--mist);overflow-wrap:anywhere}
+.home-sponsor__copy{min-width:0}
+.home-sponsor p{margin:0}
+.home-sponsor .home-sponsor__label{color:var(--ocean);font-size:.9rem;font-weight:700}
+.home-sponsor h2{margin:4px 0;font:700 1.5rem/1.2 var(--head);color:var(--ink)}
+.home-sponsor a{display:inline-flex;align-items:center;min-height:44px;color:var(--ocean);font-weight:700;text-underline-offset:3px}
+.home-sponsor img{flex:none;width:clamp(48px,16vw,88px);height:auto;aspect-ratio:1;object-fit:contain;border-radius:5px}
+@media(max-width:420px){.home-sponsor{gap:12px;padding:12px}}
