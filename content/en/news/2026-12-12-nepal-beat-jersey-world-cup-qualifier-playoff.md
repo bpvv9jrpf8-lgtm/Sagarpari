@@ -1,14 +1,10 @@
 ---
 title: "World Cup Qualifier Play-off: Nepal beat Jersey by three wickets"
-date: 2026-12-12T07:00:00-05:00
+date: 2026-12-12T19:10:00-05:00
 category: nepal
-summary: "Nepal beat Jersey by three wickets at the World Cup Qualifier Play-off, recovering from 46/4 on fifties by Rohit Paudel and Basir Ahamad. Third win in a row."
-source: "ICC — ICC Cricket World Cup Qualifier Play-off 2026: Day 7 wrap"
-sourceUrl: "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-7-wrap"
-source1: "Kathmandu Post — Nepal defeat Jersey by three wickets"
-sourceUrl1: "https://kathmandupost.com/sports/2026/12/12/nepal-defeat-jersey-by-three-wickets"
-source2: "Ratopati English — Nepal defeats Jersey by 3 wickets"
-sourceUrl2: "https://english.ratopati.com/story/90617/rohit-and-bashirs-half-centuries-lead-nepal-to-a-3-wicket-defeat-of-jersey"
+summary: "Nepal beat Jersey by three wickets for a third straight win at the Cricket World Cup Qualifier Play-off, with fifties from Rohit Paudel and Basir Ahmad."
+source: "The Kathmandu Post — Nepal defeat Jersey by three wickets"
+sourceUrl: "https://kathmandupost.com/sports/2026/12/12/nepal-defeat-jersey-by-three-wickets"
 image: "/images/nepal-cricket-tu-ground2.png"
 imageAlt: "Tribhuvan University cricket ground in Kirtipur (file photo)"
 imageCredit: "Photo: Godknowme1 / Wikimedia Commons (CC BY-SA 4.0)"
@@ -17,30 +13,32 @@ ne: nepal-beat-jersey-world-cup-qualifier-playoff
 draft: false
 ---
 
-Nepal made it three wins in a row at the **ICC Men's Cricket World Cup Qualifier Play-off** on Saturday, Dec. 12, **beating Jersey by three wickets** at the Tribhuvan University International Cricket Ground in Kirtipur.
+Nepal have won their third match in a row at the **ICC Men's Cricket World Cup Qualifier Play-off**. On Saturday, December 12, at Tribhuvan University International Cricket Ground in Kirtipur, **Nepal beat Jersey by three wickets.**
 
-Chasing 169, Nepal lost four early wickets before captain Rohit Paudel and Basir Ahamad rebuilt the innings with half-centuries. Nepal finished on **172 for 7 in 39.2 overs**, with 64 balls to spare.
+After losing their opener to Italy, Nepal have now beaten Uganda, the UAE and Jersey. The Kathmandu Post called the win a major boost for a team aiming to finish in the top four of the eight-team Play-off.
 
-## Bowlers hold Jersey to 168
+## Jersey held to 168
 
-Jersey won the toss, chose to bat and made **168 for 9 in 50 overs**. Josh Lawrenson, batting at No. 4, finished **58 not out off 126 balls** without hitting a single boundary. Charlie Brennan added 28, Jonty Jenner 27 and Harrison Carlyon 20.
+Batting first, Jersey made **168 for 9**. Josh Lawrenson, batting at No. 4, finished unbeaten on 58 off 126 balls without hitting a single boundary.
 
-For Nepal, **Abhishesh Gautam took 3 for 20 in his 10 overs** and **Basir Ahamad took 3 for 24**. Sandeep Lamichhane picked up 2 for 26 and Lalit Rajbanshi took one wicket.
+For Nepal, **Basir Ahmad and Abhishek Gautam took three wickets each**. Sandeep Lamichhane took two and Lalit Narayan Rajbanshi one.
 
-## From 46/4 to a 97-run stand
+## Early wobble, then a rescue stand
 
-Nepal's start was shaky. Openers Kushal Bhurtel (2) and Aasif Sheikh (8) fell cheaply, and by the 12th over Nepal were **46 for 4**. Ishan Pandey made 17 and Dev Khanal 2.
+Chasing 169, Nepal started poorly. Openers Kushal Bhurtel (2) and Aasif Sheikh (8) fell early, and Ishan Pandey made 17.
 
-**Rohit Paudel (60 off 83)** and **Basir Ahamad (51 off 77)** then put on **97 for the fifth wicket**. According to the Kathmandu Post, it was Basir's first ODI fifty.
+Captain **Rohit Paudel and Basir Ahmad then put on 97 for the fifth wicket**. Paudel made 60 off 83 balls before falling in the 33rd over with the score on 143. Ahmad scored 51 off 77 balls, his first ODI fifty.
 
-The finish got tense. Lawrenson removed Basir and Karan KC within three balls to leave Nepal on 166 for 7, but **Gulshan Jha hit the winning boundary** and finished 16 not out off 21 balls.
+## A nervy finish
 
-Lawrenson took 2 for 16 for Jersey, and debutant Scott van Breda also took two wickets.
+The end got tense. Ahmad was out going for a six on the first ball of the 39th over, with Nepal on 166, and Karan KC was out for a duck in the same over.
+
+Gulshan Jha settled it with a four off the second ball of the 40th over. Jha finished 16 not out off 21 balls, with Abhishek Gautam unbeaten on 2.
 
 ## What's next
 
-Eight teams are in the Play-off, and **the top four advance to next year's World Cup Qualifier.** After losing their opener to Italy, Nepal have now beaten Uganda, the UAE and Jersey. The Kathmandu Post noted that Nepal have lost the toss in all four games.
+The eight teams in the Play-off each play one another once, and **the top four advance to next year's World Cup Qualifier**. Nepal have won three of their four games so far, with three left to play.
 
-In the day's other match, at Mulpani, Canada beat Namibia by six wickets.
+The Kathmandu Post wrote that Nepal look likely to make the World Cup Qualifier in South Africa and Namibia next year, but qualification is not yet officially confirmed.
 
-For fans in the U.S.: Nepal is 10 hours 45 minutes ahead of U.S. Eastern Time, so daytime matches in Nepal usually fall overnight on the previous evening here.
+For fans in the US: Nepal is 10 hours 45 minutes ahead of US Eastern Time, so a daytime match in Nepal falls on the previous night in the US.
