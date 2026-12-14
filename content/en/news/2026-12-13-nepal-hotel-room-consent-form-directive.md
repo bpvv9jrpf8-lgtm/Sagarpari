@@ -1,6 +1,7 @@
 ---
 title: "Nepal: adults sharing a hotel room must sign a consent form"
 date: 2026-12-13T15:20:00-05:00
+updated: 2026-12-14T00:02:58-05:00
 category: nepal
 summary: "A Nepal Law Ministry directive requires two or more adults sharing a room at hotels, lodges or guesthouses to sign a consent declaration with ID."
 source: "The Tourism Times — Hotels, resorts and spas directed to tighten guest verification and safety measures"
@@ -21,7 +22,7 @@ According to Onlinekhabar English, the ministry recently issued a 10-point direc
 
 ## What the directive says
 
-- **ID for every guest:** Hotels must collect official photo ID and contact details from every guest, including children. Accepted documents include citizenship certificates, passports, national ID cards, voter ID cards and driver's licenses.
+- **ID for every guest:** Hotels must collect official photo ID and contact details from every guest, including children. Accepted documents include citizenship certificates, passports, national ID cards, voter ID cards and driver's licenses. For educational trips or programs organized by an educational institution, that institution manages student IDs and records.
 - **Adults sharing a room:** Two or more adults must each give independent, informed consent on a prescribed declaration that includes their name, address and signature, along with official ID.
 - **Minors:** For children traveling with parents or guardians, the relationship must be established through documents or other appropriate checks, and anything suspicious reported to the nearest police office. Minors arriving alone or with someone who is not their guardian may be accommodated only after staff call the parent or guardian to confirm consent and safety.
 - **Records:** Hotels must securely keep each guest's full name, permanent and temporary addresses, ID documents, phone numbers, and arrival and departure dates and times. Visitors who enter guests' rooms must also be logged, with entry and exit times.
@@ -37,4 +38,4 @@ Former Finance Minister Rameshore Khanal called the consent-signature provision 
 
 Many Nepali Americans travel home during the winter holidays and stay in hotels, lodges or guesthouses. When checking in, it is wise for every adult to carry a government photo ID such as a passport, and for adults sharing a room to be ready to fill out a declaration. Families traveling with children may also want documents that show the relationship.
 
-We will add details on when the directive takes effect and what the form looks like once the ministry's official notice is publicly available.
+The ministry posted the [official notice](https://www.moljpa.gov.np/headline/104) on Dec. 12. It lists what goes in the declaration but provides neither a separate sample form nor a separate start date for the requirement. The three months mentioned in the notice are for the Home Ministry to set security standards for lodging providers, not a grace period for the consent form.
