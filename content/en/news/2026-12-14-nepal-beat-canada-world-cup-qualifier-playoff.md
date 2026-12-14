@@ -1,6 +1,7 @@
 ---
 title: "World Cup Qualifier Play-off: Nepal beat Canada by five wickets"
 date: 2026-12-14T05:10:00-05:00
+updated: 2026-12-14T08:03:27-05:00
 category: nepal
 summary: "Kushal Bhurtel's 91 led Nepal past Canada by five wickets for a fourth straight win at the World Cup Qualifier Play-off, keeping them second in the table."
 source: "Khabarhub — Nepal beats Canada by five wickets"
@@ -25,18 +26,18 @@ After losing their opener to Italy, it is Nepal's **fourth straight win**, follo
 
 Batting first, Canada were bowled out for **199 in 44.4 overs**. Nicholas Kirton top-scored with 61 off 57 balls, captain Hamza Tariq made 48 off 64 and Yuvraj Samra added 40.
 
-**Sandeep Lamichhane took three wickets** for Nepal and Gulshan Jha took two. Karan KC, Lalit Rajbanshi and captain Rohit Paudel picked up one each.
+**Captain Sandeep Lamichhane took three wickets** for Nepal and Gulshan Jha took two. Karan KC, Lalit Rajbanshi and Rohit Paudel picked up one each.
 
 ## Bhurtel falls nine short of a hundred
 
 Opener **Kushal Bhurtel scored 91 off 102 balls**, a big turnaround after he was out for 2 against Jersey. Nepal put on 71 for the first wicket.
 
-Bhurtel and captain **Rohit Paudel then added 72 for the third wicket**. Paudel made 43 off 53 balls. Asif Sheikh scored 12, Ishan Pandey 3 and Basir Ahmad 1.
+Bhurtel and **Rohit Paudel then added 72 for the third wicket**. Paudel made 43 off 53 balls. Asif Sheikh scored 12, Ishan Pandey 3 and Basir Ahmad 1.
 
 **Gulshan Jha (22 not out off 16 balls) and Dipendra Singh Airee (11 not out)** finished the chase. According to Ratopati, Bhurtel was named Player of the Match.
 
 ## Second in the table, Namibia on top
 
-The win gives Nepal **eight points** from five matches (four wins, one loss). According to the table published by Ratopati, Nepal are second with a net run rate of +0.654. Namibia also have eight points but sit first on a better net run rate (+2.450).
+The win gives Nepal **eight points** from five matches (four wins, one loss). According to the [ICC’s Day 9 standings](https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-9-wrap), Nepal are second with a net run rate of +0.654. Namibia also have eight points but sit first on a better net run rate (+2.450).
 
-Eight teams are in the play-off, each playing the others once, and the top four advance to the next stage of World Cup qualifying. Nepal still have matches left against **Namibia and Kuwait**. We will share the dates and times once they are confirmed on the official schedule.
+Eight teams are in the play-off, each playing the others once, and the top four advance to the next stage of World Cup qualifying. The [ICC fixture list](https://www.icc-cricket.com/media-releases/icc-men-s-cricket-world-cup-qualifier-playoff-commences-in-nepal-on-4-december) has Nepal playing **Namibia on Friday, Dec. 18**, and **Kuwait on Monday, Dec. 21**, both in Kirtipur. A top-four finish sends Nepal to the global qualifier, not directly to the World Cup.
