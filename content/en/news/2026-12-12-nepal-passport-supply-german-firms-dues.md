@@ -1,6 +1,7 @@
 ---
 title: "Nepal passport shortage risk as unpaid German firms halt supply"
 date: 2026-12-12T17:20:00-05:00
+updated: 2026-12-14T04:04:43-05:00
 category: nepal
 summary: "German firm Veridos has stopped supplying Nepali passport booklets over unpaid dues. The Department of Passports has about 100,000 left, roughly a month's supply."
 source: "The Kathmandu Post — Nepal's passport supply woes could resurface as unpaid dues leave German firms 'unable' to deliver (Dec. 12, 2026)"
@@ -39,4 +40,10 @@ German Ambassador Udo Eugen Volz met Foreign Minister Shisir Khanal and Foreign 
 
 ## What it means for Nepalis in the US
 
-Many Nepalis in the United States renew their passports through the embassy. The government has not said how the shortage might affect passport services at missions abroad, and spokespersons for the foreign ministry and the Department of Passports did not respond to the Post. If your passport is close to expiring, it makes sense to apply for renewal early and keep an eye on embassy notices.
+There is no confirmed pause in passport services at Nepal’s U.S. missions because of the booklet supply dispute. Before booking a renewal or first-time passport appointment, check which office serves your address and what documents it requires.
+
+- [New York: How to apply for an e-passport](https://nyc.nepalconsulate.gov.np/content/62/how-to-apply-for-an-e-passport/)
+- [Dallas: Passport service information](https://dls.nepalconsulate.gov.np/pages/passport-1/)
+- [Washington, D.C.: Embassy passport section contact](https://us.nepalembassy.gov.np/pages/contact-3/)
+
+The [San Francisco consulate](https://sf.nepalconsulate.gov.np/pages/contact-7/) says its services closed permanently on Sept. 1, 2026. That closure is separate from the current dispute over unpaid supplies.
