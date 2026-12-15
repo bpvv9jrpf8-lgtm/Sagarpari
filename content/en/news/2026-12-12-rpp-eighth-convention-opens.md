@@ -13,12 +13,18 @@ imageCredit: "Archive photo: Aajako Press / Wikimedia Commons (CC BY 3.0, 2022)"
 author: "SagarPari Desk"
 draft: false
 ne: rpp-eighth-convention-opens
-updated: 2026-12-14T12:01:40-05:00
+updated: 2026-12-15T00:00:00-05:00
 ---
 
 Rajendra Lingden won a second term as chair of Nepal’s Rastriya Prajatantra Party (RPP) at its eighth convention in Kathmandu on Monday, Dec. 14. Election committee member Bharat Pathak [told Ratopati](https://english.ratopati.com/story/90892/rajendra-lingden-elected-as-rpp-chairman) that Lingden received **2,092 votes** and Gyan Bahadur Shahi **1,291**. [Khabarhub confirmed the result](https://english.khabarhub.com/2026/14/579362/).
 
 Lingden first won the chair in 2021. The result above is for the party chair; it is not a tally for all central committee positions.
+
+## Who won the other leadership posts?
+
+The [convention tally](https://nepallive.com/uploads/posts/1_seVc5agRgs-1797261805.webp) names Dhruva Bahadur Pradhan, Bhuwan Kumar Pathak and Gopal Dahal as vice chairs, with Kunti Devi Pokhrel winning the women’s vice chair seat. Rajesh Giri and Rajendra Gurung won general secretary seats, and Khusbu Oli won the women’s general secretary seat. [Onlinekhabar also reported these results](https://www.onlinekhabar.com/2026/12/2077353/who-was-elected-to-the-new-central-working-committee-of-the-rpp-with-list).
+
+Purna Bahadur Chand, Deepak Kumar Rai and Dhruva Bahadur Rayamajhi won joint general secretary seats, and Basanti Shahi won the women’s joint general secretary seat. The [full results](https://nepallive.com/story/354278) include the central committee members.
 
 ## What delegates decided in the closed session
 
