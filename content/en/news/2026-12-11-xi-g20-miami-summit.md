@@ -1,7 +1,7 @@
 ---
 title: "Xi arrives in Miami for G20; local travel delays expected"
 date: 2026-12-11T03:35:00-05:00
-updated: 2026-12-13T16:05:44-05:00
+updated: 2026-12-14T20:00:00-05:00
 category: trending
 summary: "Chinese President Xi Jinping arrived Sunday. Leaders meet December 14 and 15, and Miami-Dade County advises travelers to allow extra time."
 source: "Xinhua on China’s government portal: Xi arrives in Miami"
@@ -21,6 +21,12 @@ draft: false
 Chinese President **Xi Jinping** arrived in Miami, Florida, on Sunday, December 13, for the G20 leaders’ summit. [Xinhua confirmed his arrival on China’s government portal](https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html). [AFP also reported the arrival](https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340).
 
 China’s foreign ministry had [announced December 13 to 16](https://www.fmprc.gov.cn/eng/xw/wsrc/202612/t20261211_12077755.html) for Xi’s visit. The leaders’ meetings themselves are scheduled for **Monday, December 14, and Tuesday, December 15**, in Doral, [Miami-Dade County says](https://www.miamidade.gov/g20/).
+
+## Day one: Progress in U.S. trade talks with India and Vietnam
+
+On December 14, the United States announced that separate trade negotiations with India and with Vietnam had largely concluded. The [U.S.–India joint statement](https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf) says both countries will now start their domestic processes to prepare the interim agreement for signature and entry into force.
+
+President Donald Trump and Vietnam’s To Lam signed a [joint statement](https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/) confirming that negotiations had largely concluded. [Vietnam’s government also confirmed](https://en.baochinhphu.vn/viet-nam-us-sign-reciprocol-trade-agreement-111261214220139397.htm) the signing of the statement. These were bilateral announcements, not a G20-wide decision. The announcements did not themselves put new tariff rates into effect.
 
 ## Trump and Xi are scheduled to meet Tuesday
 
