@@ -1,43 +1,31 @@
 ---
-title: "76 opposition MPs petition Nepal's President to summon Parliament"
+title: "Nepal President summons House of Representatives for Dec. 23"
 date: 2026-12-14T11:20:00-05:00
-updated: 2026-12-14T12:01:40-05:00
+updated: 2026-12-15T08:07:51-05:00
 category: nepal
 ne: opposition-76-mps-petition-president-house-session
-summary: "The President’s Office confirmed it received a request under Article 93(3). Reports count 76 signatures; no House sitting date has been announced."
-source: "OnlineKhabar English — 76 opposition lawmakers petition President to summon Parliament (Dec 14, 2026)"
-sourceUrl: "https://english.onlinekhabar.com/opposition-petition-president-parliament.html"
-source1: "Nepal News — MPs from opposition parties submit petition to President Paudel (Dec 14, 2026)"
-sourceUrl1: "https://english.nepalnews.com/s/politics/mps-from-opposition-party-submit-petition-to-president-paudel/"
-image: "/images/2026-12-07-opposition-special-parliament-session.png"
-imageAlt: "Illustration of a parliament building with a locked door, a gavel and a signed petition"
-imageCredit: "Illustration: SagarPari graphic"
+summary: "The House will meet at 2 p.m. Nepal time on Dec. 23 in Singha Durbar, after a written request signed by 76 lawmakers."
+source: "OnlineKhabar English"
+sourceUrl: "https://english.onlinekhabar.com/president-summon-house-of-representatives.html"
+source1: "Equity Nepal"
+sourceUrl1: "https://equitynepal.com/2026/12/15/112091/"
+image: "/images/2026-12-13-nepal-infrastructure-staff-phones.jpg"
+imageAlt: "Archive view of the main gate at Singha Durbar, Kathmandu"
+imageCredit: "Archive photo: Gaurav Dhwaj Khadka / Wikimedia Commons (CC BY-SA 4.0, 2021)"
 author: SagarPari Desk
 draft: false
 ---
 
-Nepal’s President’s Office confirmed that it received a written request to convene the House of Representatives on Monday, Dec. 14. [The Kathmandu Post](https://kathmandupost.com/national/2026/12/14/opposition-mps-petition-president-to-summon-special-parliamentary-session) and Onlinekhabar reported 76 lawmakers signed the petition, above the 69 required.
+President Ramchandra Paudel has summoned Nepal’s House of Representatives for **Wednesday, December 23, at 2 p.m. Nepal time**. The opening sitting is scheduled at the Federal Parliament building in Singha Durbar, Kathmandu. [OnlineKhabar](https://english.onlinekhabar.com/president-summon-house-of-representatives.html) and [Equity Nepal](https://equitynepal.com/2026/12/15/112091/) reported the announcement, citing President’s Office spokesperson Madan Koirala.
 
-Reports differ about which parties’ lawmakers signed. The President’s Office did not publish a list of signatories in its acknowledgment.
+## What prompted the summons?
 
-## What the President's office said
+The [President’s Office confirmed](https://president.gov.np/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%A8%E0%A5%8B%E0%A4%9F-6/) on December 14 that it had received a written request under Article 93(3) of the Constitution. [The Kathmandu Post](https://kathmandupost.com/national/2026/12/14/opposition-mps-petition-president-to-summon-special-parliamentary-session) reported that 76 lawmakers signed it. The provision requires at least a quarter of House members to request a sitting when the House is not in session, or 69 members in a 275-seat chamber.
 
-[The President’s Office press note](https://president.gov.np/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8-%E0%A4%A8%E0%A5%8B%E0%A4%9F-6/) said the request was filed under Article 93(3) of the Constitution. [Onlinekhabar reported](https://www.onlinekhabar.com/2026/12/2077228/president-summons-opposition-parties-after-petition-is-filed) that President Ramchandra Paudel invited opposition leaders to meet on Dec. 15. That meeting is not a summons for the House.
+Before announcing the date on Tuesday, Paudel met opposition leaders at Sheetal Niwas to discuss the petition, [Radio Nepal reported](https://radionepalonline.com/en/2026/12/15/440087.html), citing the president’s personal secretariat. The meeting at Sheetal Niwas was a consultation; the December 23 date is for the House itself.
 
-Article 93(3) lets one-fourth of House members ask in writing for a session when Parliament is not sitting. In the 275-member House, that means at least 69 signatures. The opposition submitted seven more than that.
+## What the opposition wants to discuss
 
-As of this writing, no decision or date for a session has been announced.
+Opposition parties have objected to the government changing laws through ordinances while the House is not sitting. They also raised flood response, housing for people without secure tenure and press freedom in their push to convene the House. These are issues the opposition wants to raise, not a confirmed agenda for the first sitting.
 
-## How we got here
-
-- **December 9:** Opposition leaders met the Speaker and the President to demand a session, warning they would file a written petition if none was called by Monday.
-- **December 13:** Opposition whips began collecting signatures. Flood and disaster response, landless squatters, press freedom and the government's ordinances were set to be raised in the petition.
-- **December 14:** The petition, with 76 signatures, was registered at the President's office.
-
-## The ordinance dispute
-
-A central opposition complaint is that the government has been changing laws by ordinance while Parliament is not in session. Last week the President issued several ordinances touching labor, foreign employment, investment and infrastructure.
-
-On Monday, President Paudel issued yet another ordinance, this one amending several forest and environment laws. It was issued on the government's recommendation under Article 114(1) of the Constitution, with the stated aim of making investment and infrastructure development easier, [OnlineKhabar English reported](https://english.onlinekhabar.com/president-ordinance-forest-environment.html). Details of exactly which laws were changed and how have not yet been made public.
-
-When the House will meet now depends on the President's office. SagarPari will update this story as new information comes in.
+[Archive photo: Gaurav Dhwaj Khadka / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Singha_Durbar.jpg), 2021, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized for the web. It shows the main gate of the Singha Durbar complex, not the parliamentary chamber.
