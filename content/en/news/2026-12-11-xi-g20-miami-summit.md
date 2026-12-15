@@ -1,9 +1,9 @@
 ---
-title: "Xi arrives in Miami for G20; local travel delays expected"
+title: "G20 closing declaration calls for energy and AI cooperation"
 date: 2026-12-11T03:35:00-05:00
-updated: 2026-12-15T12:01:17-05:00
+updated: 2026-12-15T16:05:46-05:00
 category: trending
-summary: "Chinese President Xi Jinping arrived Sunday. Leaders meet December 14 and 15, and Miami-Dade County advises travelers to allow extra time."
+summary: "The Doral Declaration backs wider energy access and voluntary AI cooperation while leaving technology rules to each country."
 source: "Xinhua on China’s government portal: Xi arrives in Miami"
 sourceUrl: "https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html"
 source1: "Miami-Dade County: Summit dates and traveler updates"
@@ -17,6 +17,12 @@ author: "SagarPari Desk"
 ne: xi-g20-miami-summit
 draft: false
 ---
+
+On December 15, the White House released the G20 summit’s [Doral Declaration](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/). It calls for investment in reliable, affordable energy and for countries to work together voluntarily on emerging technologies, including AI. It leaves those technologies’ regulation to individual countries rather than setting a common rule, [the Associated Press reported](https://apnews.com/article/f8d79142d5e13539b1661991a771e148).
+
+The text lists China among the endorsers, but does not list Brazil or South Africa. The United Kingdom is next to hold the G20 presidency in 2027. The declaration is separate from the six-country transport corridor statement and does not announce a U.S.–China trade agreement.
+
+## How the summit began
 
 Chinese President **Xi Jinping** arrived in Miami, Florida, on Sunday, December 13, for the G20 leaders’ summit. [Xinhua confirmed his arrival on China’s government portal](https://english.www.gov.cn/news/202612/14/content_WS6b1ec6efc6d00ca5f9a0edc4.html). [AFP also reported the arrival](https://www.arabnews.com/world/xi-arrives-in-miami-for-g20-meeting-chinese-state-media-3016340).
 

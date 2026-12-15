@@ -1,12 +1,13 @@
 ---
 title: "Judge orders DV-2027 lottery registration to open by Dec. 31"
 date: 2026-12-15T05:35:00-05:00
+updated: 2026-12-15T16:05:46-05:00
 category: immigration
 summary: "A federal judge ordered the State Department to announce DV-2027 registration details by Dec. 28 and open a 30-day entry window by Dec. 31."
-source: "United Herald — Judge orders U.S. to open 2027 green card lottery by Dec. 31 (Dec. 15, 2026)"
-sourceUrl: "https://unitedherald.org/en/posts/judge-orders-us-to-open-2027-green-card-lottery-by-dec-31-7843482"
-source1: "24 Ghanta Nepal — DV-2027 Lottery Registration Ordered to Open by December 31 (Dec. 15, 2026)"
-sourceUrl1: "https://www.24ghantanepal.com/article/us-federal-judge-orders-dv-2027-lottery-registration-to-open-by-december-31-2026"
+source: "U.S. District Court, S.D. California — Dec. 14 order, Kuznetsova v. Rubio, ECF 18"
+sourceUrl: "https://www.courthousenews.com/wp-content/uploads/2026/12/kuznetsova-v-rubio-order-121426.pdf"
+source1: "U.S. Department of State — Visa news"
+sourceUrl1: "https://travel.state.gov/content/travel/en/News/visas-news.html"
 image: "/images/green-card-card.png"
 imageAlt: "Sample U.S. permanent resident card (green card)"
 imageCredit: "Photo: USCIS / Wikimedia Commons (Public domain)"
@@ -16,7 +17,7 @@ breaking: true
 draft: false
 ---
 
-A federal court has ordered the State Department to reopen registration for the stalled DV-2027 Diversity Visa program, better known as the "green card lottery." On Dec. 14, U.S. District Judge Jinsook Ohta granted a preliminary injunction in *Kuznetsova v. Rubio* and set tight deadlines.
+A federal court has ordered the State Department to open registration for the stalled DV-2027 Diversity Visa program, better known as the "green card lottery." On Dec. 14, U.S. District Judge Jinsook Ohta granted a preliminary injunction in *Kuznetsova v. Rubio* and set tight deadlines.
 
 ## The court's deadlines
 
@@ -33,7 +34,7 @@ On Oct. 29, the Ninth Circuit Court of Appeals put an earlier order to open regi
 
 ## What Nepali applicants should do now
 
-Registration is **not open yet**. The official announcement is due by Dec. 28. Until then, do not pay money or hand over personal details to any website claiming to register you — it may be a scam. Being selected does not guarantee a visa: selectees still have to complete the DS-260 form, an interview and a medical exam, and interviews are scheduled only when visa numbers are available.
+Registration is **not open yet**. The court set Dec. 28 as the deadline for the [State Department’s official visa announcement](https://travel.state.gov/content/travel/en/News/visas-news.html); it is not a deadline to enter the lottery. The exact entry dates have not been announced. See the [State Department’s fraud warning](https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fraud.html). Until then, do not pay money or hand over personal details to any website claiming to register you — it may be a scam. Being selected does not guarantee a visa: selectees still have to complete the DS-260 form, an interview and a medical exam, and interviews are scheduled only when visa numbers are available.
 
 The government could still appeal and ask a higher court to pause this order, so the timeline may change until the official announcement comes out.
 
