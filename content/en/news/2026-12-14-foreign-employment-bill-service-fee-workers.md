@@ -1,8 +1,9 @@
 ---
-title: "Nepal Bill Lets Agencies Charge Workers if Employers Won't Pay"
+title: "Nepal bill proposes capped fees for migrant workers"
 date: 2026-12-14T07:10:00-05:00
+updated: 2026-12-15T00:00:00-05:00
 category: jobs
-summary: "A Cabinet-approved amendment to Nepal's Foreign Employment Act makes employers cover recruitment costs, but lets agencies charge workers a capped fee if they don't."
+summary: "A Cabinet-approved bill would allow capped worker-paid recruitment fees if employers do not pay. The proposal is not law."
 source: "The Kathmandu Post — Bill proposes allowing agencies to charge workers recruitment costs if employers refuse to pay"
 sourceUrl: "https://kathmandupost.com/national/2026/12/14/bill-proposes-allowing-agencies-to-charge-workers-recruitment-costs-if-employers-refuse-to-pay"
 source1: "OnlineKhabar English — Free visa, free ticket system to be scrapped"
@@ -15,7 +16,7 @@ ne: foreign-employment-bill-service-fee-workers
 draft: false
 ---
 
-Nepal's Cabinet has approved a bill amending the **Foreign Employment Act 2007** that would end the "free visa, free ticket" arrangement for migrant workers. According to The Kathmandu Post, the bill makes employers responsible for recruitment costs, but if an employer refuses to pay, recruitment agencies could charge workers a **service fee** up to a government-set cap. The changes take effect only after Parliament passes the bill.
+Nepal's Cabinet has approved a bill amending the **Foreign Employment Act 2007** that would end the "free visa, free ticket" arrangement for migrant workers. According to The Kathmandu Post, the bill would make employers responsible for recruitment costs, but if an employer refuses to pay, recruitment agencies could charge workers a **service fee** up to a government-set cap. The bill has not become law and does not authorize any new worker-paid fee now.
 
 On December 4, Labour Minister Ramjee Yadav said the government planned to scrap the free-visa policy and amend 67 provisions of the Act. That plan has now become a bill.
 
