@@ -1,0 +1,40 @@
+---
+title: "Judge orders DV-2027 lottery registration to open by Dec. 31"
+date: 2026-12-15T05:35:00-05:00
+category: immigration
+summary: "A federal judge ordered the State Department to announce DV-2027 registration details by Dec. 28 and open a 30-day entry window by Dec. 31."
+source: "United Herald — Judge orders U.S. to open 2027 green card lottery by Dec. 31 (Dec. 15, 2026)"
+sourceUrl: "https://unitedherald.org/en/posts/judge-orders-us-to-open-2027-green-card-lottery-by-dec-31-7843482"
+source1: "24 Ghanta Nepal — DV-2027 Lottery Registration Ordered to Open by December 31 (Dec. 15, 2026)"
+sourceUrl1: "https://www.24ghantanepal.com/article/us-federal-judge-orders-dv-2027-lottery-registration-to-open-by-december-31-2026"
+image: "/images/green-card-card.png"
+imageAlt: "Sample U.S. permanent resident card (green card)"
+imageCredit: "Photo: USCIS / Wikimedia Commons (Public domain)"
+author: "SagarPari Desk"
+ne: dv-2027-registration-court-order-dec31
+breaking: true
+draft: false
+---
+
+A federal court has ordered the State Department to reopen registration for the stalled DV-2027 Diversity Visa program, better known as the "green card lottery." On Dec. 14, U.S. District Judge Jinsook Ohta granted a preliminary injunction in *Kuznetsova v. Rubio* and set tight deadlines.
+
+## The court's deadlines
+
+- **By Dec. 28:** The State Department must announce the registration dates, the entry website and the rules.
+- **By Dec. 31:** Registration must open and stay open for **30 days**. The department picks the exact opening date.
+- **By Feb. 6, 2027:** Screening of all entries must be finished.
+- **By Feb. 13, 2027:** The department must run the random selection and notify those chosen.
+
+All deadlines are set at midnight U.S. Eastern time. Visa processing will continue until Sept. 30, 2027, or until that year's visa numbers run out.
+
+## Why the new order?
+
+On Oct. 29, the Ninth Circuit Court of Appeals put an earlier order to open registration on hold. Three prospective applicants then filed a new lawsuit, and the Dec. 14 order came in that case.
+
+## What Nepali applicants should do now
+
+Registration is **not open yet**. The official announcement is due by Dec. 28. Until then, do not pay money or hand over personal details to any website claiming to register you — it may be a scam. Being selected does not guarantee a visa: selectees still have to complete the DS-260 form, an interview and a medical exam, and interviews are scheduled only when visa numbers are available.
+
+The government could still appeal and ask a higher court to pause this order, so the timeline may change until the official announcement comes out.
+
+*This story is for general information and is not legal advice. Consult an immigration attorney or accredited representative about your own case.*
