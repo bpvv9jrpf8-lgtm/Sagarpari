@@ -1,6 +1,7 @@
 ---
 title: "५० वर्षपछि अमेरिकाबाट फर्किएको पद्मपाणि लोकेश्वरको मूर्ति भगवान बहालमा पुनःस्थापना"
 date: 2026-12-15T11:35:00-05:00
+updated: 2026-12-15T13:40:00-05:00
 category: community
 summary: "ठमेलको भगवान बहालबाट करिब ५० वर्षअघि चोरी भई अमेरिका पुगेको १३औँ शताब्दीको पद्मपाणि लोकेश्वरको मूर्ति सोमबार आफ्नै मन्दिरमा पुनःस्थापना गरिएको छ।"
 source: "Tourism Mail — After Five Decades Abroad, Stolen 13th-Century Newar Buddhist Statue Returns to Its Historic Home in Thamel"
@@ -10,6 +11,8 @@ sourceUrl1: "https://patrukar.com/en/news/stolen-13th-century-padmapani-lokeshwo
 image: "/images/2026-12-15-padmapani-lokeshwar-statue-reinstalled-bhagwan-bahal.png"
 imageAlt: "काठमाडौंको ठमेल क्षेत्र"
 imageCredit: "तस्बिर: Vyacheslav Argenberg / Wikimedia Commons"
+source2: "Onlinekhabar English (रासस) — Arya Avalokiteshvara idol reinstalled at its original shrine"
+sourceUrl2: "https://english.onlinekhabar.com/arya-avalokiteshvara-idol-reinstalled-at-its-original-shrine.html"
 author: "सागरपारि डेस्क"
 draft: false
 ---
@@ -20,7 +23,7 @@ draft: false
 
 ## न्यूयोर्कमा हस्तान्तरण, काठमाडौंमा शोभायात्रा
 
-मूर्ति यस वर्ष **जुन २३ मा न्यूयोर्कस्थित नेपाली महावाणिज्यदूतावासमा** आयोजित समारोहमा नेपाल सरकारलाई औपचारिक रूपमा हस्तान्तरण गरिएको थियो। नेपाल ल्याएपछि यसलाई छाउनीस्थित राष्ट्रिय संग्रहालयमा राखिएको थियो।
+मूर्ति यसअघि **जुन महिनामा न्यूयोर्कस्थित नेपाली महावाणिज्यदूतावासमा** आयोजित समारोहमा नेपाल सरकारलाई औपचारिक रूपमा हस्तान्तरण गरिएको थियो। नेपाल ल्याएपछि यसलाई छाउनीस्थित राष्ट्रिय संग्रहालयमा राखिएको थियो।
 
 सोमबार बिहान भगवान बहालबाट परम्परागत बाजागाजा र सजाइएको सवारीसहितको टोली राष्ट्रिय संग्रहालय पुगेर मूर्ति बुझेको थियो। त्यसपछि मूर्तिलाई सञ्चय कोष भवनसम्म सवारीमा ल्याएर परम्परागत खटमा राखी नरसिंह चोक, डबली मार्ग, भगवती मन्दिर, गल्कोपाखा पिपलबोट र अमृत साइन्स क्याम्पस हुँदै शोभायात्रासहित भगवान बहाल पुर्‍याइएको थियो। मन्दिरको मूल ढोकामा परम्परागत विधि र पूजापाठ गरेर मूर्तिलाई भित्र लगेर मूल स्थानमा स्थापना गरिएको हो।
 
