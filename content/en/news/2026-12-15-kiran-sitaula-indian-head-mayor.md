@@ -1,6 +1,6 @@
 ---
 title: "Nepali-American Kiran Sitaula becomes mayor of Indian Head, Maryland"
-date: 2026-12-15T17:30:00-05:00
+date: 2026-12-15T17:20:00-05:00
 category: community
 summary: "Kiran Sitaula, deputy mayor of Indian Head, Maryland since 2015, took over as the town's mayor on December 1."
 source: "The Kathmandu Post — Kiran Sitaula becomes mayor of Maryland's town of Indian Head (Dec. 14)"
