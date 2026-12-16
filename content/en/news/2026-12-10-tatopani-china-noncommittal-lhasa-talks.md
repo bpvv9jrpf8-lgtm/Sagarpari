@@ -1,21 +1,24 @@
 ---
-title: "Tatopani border: China still won't commit to full reopening"
+title: "Tatopani border: Customs expects cargo clearance Dec. 17"
 date: 2026-12-10T23:20:00-05:00
+updated: 2026-12-16T12:02:07-05:00
 category: nepal
-summary: "Nepal's consul general in Lhasa pressed China to reopen the Tatopani crossing. Chinese officials cited geological risks and gave no timeline."
+summary: "Nepal announced two temporary opening windows. Customs expects vehicle clearance Dec. 17 after none passed on Dec. 16."
 source: "The Kathmandu Post — Nepal pushes to reopen Tatopani border, but China remains noncommittal (Dec. 11, 2026)"
 sourceUrl: "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
-image: /images/2026-10-26-tatopani-border-closed-again.png
-imageAlt: Illustration of a container truck stopped at a closed border gate below mountains
-imageCredit: "Illustration: SagarPari graphic"
+image: "/images/2026-12-16-tatopani-border-area.jpg"
+imageAlt: "Archive photo of the Bhote Koshi River near the Tatopani crossing"
+imageCredit: "Archive photo: Saddam19 / Wikimedia Commons (CC BY-SA 4.0, resized)"
 author: SagarPari Desk
 ne: tatopani-china-noncommittal-lhasa-talks
 draft: false
 ---
 
-Despite repeated requests from Nepal, China is still not ready to fully reopen the Tatopani border crossing. Nepal raised the issue again on Wednesday in Lhasa and got no firm answer, The Kathmandu Post reports.
+Nepal’s Foreign Ministry relayed two temporary operating windows for the Tatopani–Zhangmu crossing: **December 16–20** and **December 24–28**. The dates come from the Chinese Embassy, according to the [ministry letter quoted by Naya Patrika](https://www.nayapatrikadaily.com/news/210659/china-will-open-the-tatopani-border-crossing/) and [reported by Onlinekhabar](https://www.onlinekhabar.com/2026/12/2078061/tatopani-border-crossing-to-open-temporarily-from-today).
 
-## What happened in Lhasa
+The planned start did not bring any vehicles through customs on December 16. [Nepal News reported, citing Tatopani customs officials](https://english.nepalnews.com/s/nation/tatopani-border-point-to-resume-operations-from-thursday/), that their counterparts in Nyalam said vehicle clearance would begin Thursday, December 17. That is the expected start, not confirmation that trucks have crossed. The second window remains the one originally announced. Neither window is a permanent reopening.
+
+## Earlier talks in Lhasa
 
 Laxmi Niraula, Nepal's consul general in Lhasa, met Bao Ting, director of the Foreign Office of the Tibet Autonomous Region, on Wednesday and asked for the crossing to be reopened.
 
@@ -38,3 +41,5 @@ China has also announced plans to upgrade Korala into an international crossing.
 Foreign Minister Shisir Khanal, Parajuli, officials of the Federation of Nepalese Chambers of Commerce and Industry and local leaders have repeatedly raised the issue with Chinese counterparts, but the paper says there has been little progress.
 
 In November, Chinese Ambassador Zhang Maoming said preparations were underway to run Tatopani temporarily one or two days a week. [Read our earlier story](/en/news/tatopani-one-two-days-week-china-envoy/).
+
+[Archive photo](https://commons.wikimedia.org/wiki/File:Bhote_Koshi_River_near_the_China_border_at_Tatopani,_Sindhupalchok_District,_Nepal.jpg): Saddam19 / Wikimedia Commons, 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized; not a photo of this reopening.
