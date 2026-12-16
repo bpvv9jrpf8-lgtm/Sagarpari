@@ -1,8 +1,9 @@
 ---
-title: "Bhotekoshi flood, 100 days on: aid groups ready, Nepal offers loans"
+title: "Nepal approves extra Rs100,000 for Bhotekoshi flood families"
 date: 2026-12-04T01:20:00-05:00
+updated: 2026-12-16T16:04:08-05:00
 category: nepal
-summary: "24 groups want to build free homes for Nepal flood survivors, but the government has not approved it. Its disaster agency proposes loans up to Rs2.5M."
+summary: "Nepal’s Cabinet approved added cash relief through the prime minister’s relief fund. A payment schedule has not been announced."
 source: "The Kathmandu Post — 100 days of flood: Government neither builds homes nor allows organisations to do so (Dec. 4, 2026)"
 sourceUrl: "https://kathmandupost.com/national/2026/12/04/100-days-of-flood-government-neither-builds-homes-nor-allows-organisations-to-do-so"
 image: "/images/2026-11-27-bhotekoshi-flood-housing-grant-8-lakh.png"
@@ -12,6 +13,12 @@ author: "SagarPari Desk"
 ne: bhotekoshi-flood-100-days-housing-loans
 draft: false
 ---
+
+Nepal’s Cabinet decided on **December 16** to provide an additional **Rs100,000 per affected family** after the August Bhotekoshi flood. Communications Minister Bikram Timilsina said the cash would come through the Prime Minister’s Relief Fund, [Capital Nepal reported](https://www.capitalnepal.com/detail/89921). [Nepal News also reported the decision](https://english.nepalnews.com/s/nation/govt-to-provide-additional-rs-100000-relief-to-each-family-affected-from-bhotekoshi-mudslide/).
+
+This is a decision to provide cash relief, not confirmation that it has reached families. The reports did not specify when payments would start or how families would claim them. The new payment is separate from the permanent-housing grants and proposed loans covered below.
+
+## What was still unresolved at the 100-day mark
 
 One hundred days after the Aug. 26 Bhotekoshi flood swept away settlements along the Trishuli river, families who lost their homes still have no clear path to permanent housing. Several national and international organizations are ready to rebuild for free, but Nepal's federal government has not given them permission — and is instead telling survivors to take loans of up to Rs2.5 million, The Kathmandu Post reported on Friday.
 
