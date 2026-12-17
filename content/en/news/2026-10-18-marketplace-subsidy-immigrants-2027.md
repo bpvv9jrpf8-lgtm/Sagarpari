@@ -1,7 +1,7 @@
 ---
 title: "HealthCare.gov extends Jan. 1 coverage deadline to Dec. 22"
 date: 2026-10-18T06:30:00-04:00
-updated: 2026-12-16T16:04:08-05:00
+updated: 2026-12-17T00:00:00-05:00
 category: money
 summary: "The federal Marketplace extended the deadline for January 1 coverage by a week. State-run Marketplace deadlines can differ."
 source: "HealthCare.gov"
@@ -19,6 +19,12 @@ draft: false
 [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) has extended the deadline to choose a Marketplace plan for coverage starting **January 1, 2027**, to **December 22, 2026**. The previous deadline was December 15. [Reuters reported](https://www.reuters.com/world/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-2026-12-15/) that the Centers for Medicare & Medicaid Services (CMS) announced the one-week extension.
 
 This applies to the federal Marketplace, not automatically to states that operate their own. [Find the right Marketplace for your state](https://www.healthcare.gov/marketplace-in-your-state/) and follow its deadlines. If you use HealthCare.gov, [update your application and choose a plan](https://www.healthcare.gov/get-coverage/), then pay the first premium to the insurer.
+
+## January 1 coverage: Federal, New York and New Jersey deadlines
+
+- **HealthCare.gov:** Choose a plan by **December 22** for January 1 coverage. Its 2027 enrollment notice lists **January 31** as the overall close, separate from the January 1 coverage cutoff.
+- **[NY State of Health](https://press.health.ny.gov/node/96):** The January 1 coverage cutoff was **December 15**. [NYC Health](https://www.nyc.gov/site/doh/health/health-topics/health-insurance.page) lists open enrollment through **January 31** for Qualified Health Plans. New York City residents can call **866-467-8733** for free enrollment help.
+- **[Get Covered New Jersey](https://www.nj.gov/getcoverednj/getstarted/new/):** Choose by **December 31** for January 1 coverage. The overall deadline is **January 31**.
 
 ## Who can get Marketplace savings in 2027?
 
