@@ -1,7 +1,7 @@
 ---
 title: "HealthCare.gov: जनवरी १ को बिमाका लागि डिसेम्बर २२ सम्म समय"
 date: 2026-10-18T06:30:00-04:00
-updated: 2026-12-16T16:04:08-05:00
+updated: 2026-12-17T00:00:00-05:00
 category: money
 summary: "संघीय Marketplace ले जनवरी १ देखि बिमा सुरु गर्ने दर्ताको म्याद एक साता बढायो। आफ्नै Marketplace चलाउने राज्यका मिति फरक हुन सक्छन्।"
 source: "HealthCare.gov"
@@ -18,6 +18,12 @@ draft: false
 [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) ले जनवरी १, २०२७ बाट स्वास्थ्य बिमा सुरु गर्न योजना छान्ने म्याद **डिसेम्बर २२, २०२६** सम्म बढाएको छ। पुरानो म्याद डिसेम्बर १५ थियो। [रोयटर्सले](https://www.reuters.com/world/trump-administration-will-extend-affordable-care-act-enrollment-period-wsj-2026-12-15/) अमेरिकी मेडिकेयर तथा मेडिकेड सेवा केन्द्र (CMS) को घोषणालाई उद्धृत गर्दै म्याद एक साता थपिएको जनाएको छ।
 
 यो म्याद संघीय Marketplace को हो। आफ्नै Marketplace चलाउने राज्यमा यो मिति स्वतः लागू हुँदैन। [आफ्नो राज्यका लागि सही Marketplace हेर्नुहोस्](https://www.healthcare.gov/marketplace-in-your-state/)। HealthCare.gov प्रयोग गर्नेले [आवेदन अपडेट गरी योजना छान्न](https://www.healthcare.gov/get-coverage/) र बिमा कम्पनीलाई पहिलो प्रिमियम तिर्नुपर्छ।
+
+## जनवरी १ बाट बिमा सुरु गर्न: संघीय, न्यूयोर्क र न्यु जर्सीका मिति
+
+- **HealthCare.gov:** जनवरी १ बाट बिमा सुरु गर्न **डिसेम्बर २२** सम्म योजना छान्नुहोस्। २०२७ को योजनाका लागि सामान्य खुला दर्ता भने **जनवरी ३१** सम्म छ।
+- **[NY State of Health](https://press.health.ny.gov/node/96):** जनवरी १ बाट बिमा सुरु गर्ने म्याद **डिसेम्बर १५** थियो। [न्यूयोर्क सिटी स्वास्थ्य विभाग](https://www.nyc.gov/site/doh/health/health-topics/health-insurance.page) का अनुसार Qualified Health Plans को खुला दर्ता **जनवरी ३१** सम्म छ। सहरका बासिन्दाले **866-467-8733** मा फोन गरेर दर्तामा निःशुल्क सहायता लिन सक्छन्।
+- **[Get Covered New Jersey](https://www.nj.gov/getcoverednj/getstarted/new/):** जनवरी १ बाट बिमा सुरु गर्न **डिसेम्बर ३१** सम्म योजना छान्नुपर्छ। सामान्य खुला दर्ता **जनवरी ३१** सम्म छ।
 
 ## सन् २०२७ मा कसले सहुलियत पाउन सक्छ?
 

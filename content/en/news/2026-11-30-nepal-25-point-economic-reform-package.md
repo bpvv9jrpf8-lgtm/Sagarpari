@@ -1,6 +1,7 @@
 ---
 title: "Nepal's 25-point package: 40-year home loans, business law reform"
 date: 2026-11-30T13:10:00-05:00
+updated: 2026-12-17T00:00:00-05:00
 category: money
 summary: "Nepal unveiled a 25-point economic package: up to 80% loans for first homes, 40-year mortgages and interest relief for Bhotekoshi flood-hit businesses."
 source: "Himal Press — Govt unveils 25-point economic reform, rehabilitation package (Nov. 30, 2026)"
@@ -16,6 +17,10 @@ author: "SagarPari Desk"
 ne: nepal-25-point-economic-reform-package
 draft: false
 ---
+
+## Update: Central bank issues the first-home loan directive
+
+[Nepal Rastra Bank’s December 16 circular](https://www.nrb.org.np/contents/uploads/2026/12/Circular-7-For-Upload.pdf#page=3) lets licensed banks and financial institutions offer eligible first-time buyers and builders residential loans of up to **NPR 30 million** for up to **40 years**, after assessing income and age. The loan-to-value ratio may be up to **80%**; these are caps, not guaranteed terms. The home or apartment must be for the borrower’s own use and no larger than **3,000 square feet**. The lender must verify that the borrower has not previously taken a bank or financial institution loan to buy or build a home, and cannot count rent from the property as income for this loan.
 
 Nepal's Ministry of Finance on Monday unveiled a **25-point economic reform and rehabilitation package** focused on investment, production, jobs and economic recovery. It comes nearly eight months after the Balendra Shah-led government took office. The same day, Nepal Rastra Bank left its key interest rates unchanged in its first quarterly review of monetary policy.
 
