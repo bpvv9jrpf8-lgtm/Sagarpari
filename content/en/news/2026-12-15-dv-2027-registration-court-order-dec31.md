@@ -1,9 +1,9 @@
 ---
-title: "U.S. government appeals order to open DV-2027 lottery"
+title: "U.S. asks appeals court to pause DV-2027 lottery order"
 date: 2026-12-15T05:35:00-05:00
-updated: 2026-12-15T20:04:15-05:00
+updated: 2026-12-17T20:03:00-05:00
 category: immigration
-summary: "A Dec. 15 notice of appeal does not by itself pause the Dec. 31 order. The State Department has not announced an opening date."
+summary: "The government asked the Ninth Circuit to pause the order. No stay has been verified, and the State Department has not announced entry dates."
 source: "U.S. District Court, S.D. California — Dec. 14 order, Kuznetsova v. Rubio, ECF 18"
 sourceUrl: "https://www.courthousenews.com/wp-content/uploads/2026/12/kuznetsova-v-rubio-order-121426.pdf"
 source1: "U.S. Department of State — Visa news"
@@ -17,9 +17,11 @@ breaking: true
 draft: false
 ---
 
-The U.S. government filed a [notice of appeal](https://ecf.casd.uscourts.gov/doc1/037123448682?caseid=880775&de_seq_num=72) on December 15 in *Kuznetsova v. Rubio*, the case ordering the State Department to open DV-2027 lottery registration by December 31. The [Southern District of California’s public court feed](https://ecf.casd.uscourts.gov/cgi-bin/rss_outside.pl) lists the filing as entry 21, directed to the Ninth Circuit.
+**December 17 update:** The U.S. government filed a motion on December 16 asking the Ninth Circuit to pause the order to open DV-2027 registration. The [public copy of the appellate docket](https://www.courtlistener.com/docket/75520086/kuznetsova-et-al-v-rubio/#entry-10) lists the stay motion and a separate emergency certificate.
 
-Filing an appeal does not itself suspend the order. As of December 15 in the U.S., no new Ninth Circuit order pausing this injunction had been verified, and the State Department had not announced the registration dates. The October stay in the separate *Red Eagle Law* case is not a stay of this new order.
+Filing the motion does not put the order on hold. As of December 17, no new order granting a stay had been verified, and the State Department had not announced registration dates. The October stay in the separate *Red Eagle Law* case does not cover this order.
+
+The U.S. government filed a [notice of appeal](https://ecf.casd.uscourts.gov/doc1/037123448682?caseid=880775&de_seq_num=72) on December 15 in *Kuznetsova v. Rubio*, the case ordering the State Department to open DV-2027 lottery registration by December 31. The [Southern District of California’s public court feed](https://ecf.casd.uscourts.gov/cgi-bin/rss_outside.pl) lists the filing as entry 21, directed to the Ninth Circuit.
 
 A federal court has ordered the State Department to open registration for the stalled DV-2027 Diversity Visa program, better known as the "green card lottery." On Dec. 14, U.S. District Judge Jinsook Ohta granted a preliminary injunction in *Kuznetsova v. Rubio* and set tight deadlines.
 
