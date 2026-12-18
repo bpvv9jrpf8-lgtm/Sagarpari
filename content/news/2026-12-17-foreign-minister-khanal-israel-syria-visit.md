@@ -1,41 +1,24 @@
 ---
-title: "शान्ति सैनिकको मृत्यु: परराष्ट्रमन्त्री खनाल इजरायल र सिरिया जाने तयारीमा"
+title: "खनालको सिरिया र इजरायल भ्रमण पुष्टि, घाइते शान्ति सैनिकलाई भेट्ने"
 date: 2026-12-17T03:20:00-05:00
+updated: 2026-12-18T04:06:00-05:00
 category: nepal
-summary: "सिरियामा चार नेपाली शान्ति सैनिक मारिएपछि परराष्ट्रमन्त्री शिशिर खनालको नेतृत्वमा सेनाका अधिकारीसहितको टोली इजरायल र सिरिया जाने तयारीमा छ।"
-source: "The Kathmandu Post — Foreign minister to lead delegation to Israel and Syria after peacekeeper deaths (Dec. 17)"
-sourceUrl: "https://kathmandupost.com/national/2026/12/17/foreign-minister-to-lead-delegation-to-israel-syria-after-peacekeeper-deaths"
-source1: "Onlinekhabar English — Foreign Minister Khanal plans visits to Israel and Syria (Dec. 17)"
-sourceUrl1: "https://english.onlinekhabar.com/foreign-minister-khanal-plans-visits-to-israel-and-syria-over-deaths-of-nepali-peacekeepers.html"
-source2: "Onlinekhabar English — Foreign minister raises IDF involvement in talks with Israeli counterpart (Dec. 17)"
-sourceUrl2: "https://english.onlinekhabar.com/foreign-minister-raises-idf-involvement-in-talks-with-israeli-counterpart.html"
-image: "/images/2026-12-16-nepali-peacekeepers-killed-syria-undof.png"
-imageAlt: "पहाडबीच निगरानी चौकी, नेपालको झण्डा, शान्ति सैनिकको हेल्मेट र शोकको रिबनको सांकेतिक चित्र"
-imageCredit: "चित्र: सागरपारि ग्राफिक"
+summary: "परराष्ट्रमन्त्री शिशिर खनालले दुवै देशका अधिकारी र उपचाररत नेपाली शान्ति सैनिकलाई भेट्नेछन्। मन्त्रालयका अनुसार उनी डिसेम्बर २३ मा फर्कनेछन्।"
+source: "Nepal Ministry of Foreign Affairs — December 18 visit announcement"
+sourceUrl: "https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/"
+source1: "Reuters — Confirmed delegation to Syria and Israel"
+sourceUrl1: "https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/"
+image: "/images/2026-12-18-un-headquarters-archive.jpg"
+imageAlt: "न्युयोर्कस्थित राष्ट्रसंघको मुख्यालयबाहिरका झण्डा"
+imageCredit: "अभिलेख तस्बिर: Valarie / Wikimedia Commons (CC BY 3.0, आकार घटाइएको)"
 author: सागरपारि डेस्क
 draft: false
 ---
 
-दक्षिणी सिरियामा राष्ट्रसंघीय शान्ति सेना (UNDOF) को चौकीमा गोला खसेर चार नेपाली शान्ति सैनिक मारिएपछि नेपाल सरकारले परराष्ट्रमन्त्री शिशिर खनाललाई इजरायल र सिरिया पठाउने तयारी गरेको छ। [द काठमाडौं पोस्टका अनुसार](https://kathmandupost.com/national/2026/12/17/foreign-minister-to-lead-delegation-to-israel-syria-after-peacekeeper-deaths) खनालको नेतृत्वमा जाने टोलीमा नेपाली सेनाका वरिष्ठ अधिकारी पनि रहनेछन्।
+सिरियामा चार नेपाली शान्ति सैनिकको मृत्यु भएपछि परराष्ट्रमन्त्री शिशिर खनालको नेतृत्वमा नेपाली टोली सिरिया र इजरायल जाने तय भएको छ। [पुस ३ (डिसेम्बर १८) को विज्ञप्तिमा](https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/) परराष्ट्र मन्त्रालयले टोली शुक्रबार प्रस्थान गर्ने र खनाल डिसेम्बर २३ मा काठमाडौं फर्कने जनाएको छ। [रोयटर्सले पनि भ्रमण तालिका पुष्टि गरेको छ](https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/)।
 
-## कहिले र किन जाने?
+खनालले दुवै देशका उच्च अधिकारीसँग भेट्ने, राष्ट्रसंघीय शान्ति मिसन (UNDOF) को भ्रमण गर्ने र सिरिया तथा इजरायलमा उपचाररत नेपाली शान्ति सैनिकलाई भेट्ने मन्त्रालयले जनाएको छ। टोलीमा प्रधानमन्त्रीका सूचना तथा सञ्चार प्रविधि सल्लाहकार विवेक मिश्र र इजरायलका लागि नेपालका प्रस्तावित राजदूत सुरेशकुमार कर्ण पनि छन्।
 
-प्रधानमन्त्री बालेन्द्र शाह, परराष्ट्रमन्त्री खनाल र प्रधानसेनापति अशोकराज सिग्देलबीच भएको बैठकले टोली पठाउने निर्णय गरेको हो। परराष्ट्र मन्त्रालयका एक वरिष्ठ अधिकारीका अनुसार टोली बिहीबार साँझ वा शुक्रबार बिहानै प्रस्थान गर्न सक्छ, तर समय अझै तय भएको छैन। ती अधिकारीले भने, "स्थिति संवेदनशील भएकाले परराष्ट्रमन्त्रीलाई इजरायल र सिरिया जान सुझाव दिइएको हो।" सेनाका कुन अधिकारी जाने भन्ने नाम सार्वजनिक भएको छैन।
+शान्ति सैनिकको मृत्युबारे राष्ट्रसंघीय मिसनले [आफ्नै छानबिन थालेको छ](/news/four-nepali-peacekeepers-killed-army-probe/)। खनालको भ्रमण उक्त छानबिनभन्दा अलग हो।
 
-[अनलाइनखबरका अनुसार](https://english.onlinekhabar.com/foreign-minister-khanal-plans-visits-to-israel-and-syria-over-deaths-of-nepali-peacekeepers.html) खनाल पहिले इजरायल जाने र त्यसपछि सिरियामा घटनास्थल पुग्नेबारे छलफल भइरहेको छ। आधिकारिक पत्राचार भने अझै पूरा भएको छैन।
-
-## इजरायली परराष्ट्रमन्त्रीसँग फोन वार्ता
-
-अनलाइनखबरका अनुसार खनालले बुधबार राति इजरायली परराष्ट्रमन्त्री यायर लापिदसँग फोनमा कुरा गरेका थिए। खनालले प्रतिनिधिसभाको अन्तर्राष्ट्रिय सम्बन्ध तथा पर्यटन समितिलाई बिहीबार दिएको जानकारीअनुसार नेपालले घटनामा [इजरायली सेना (IDF) को संलग्नताबारे गम्भीर चिन्ता](https://english.onlinekhabar.com/foreign-minister-raises-idf-involvement-in-talks-with-israeli-counterpart.html) राख्दै थप विवरण र घाइतेको उपचारमा सहयोग मागेको थियो।
-
-खनालका अनुसार लापिदले मृत्युप्रति दुःख व्यक्त गर्दै इजरायल सरकार आवश्यक सबै सहयोग गर्न तयार रहेको बताए। अनलाइनखबरका अनुसार लापिदले आक्रमण जानाजानी नभएको र राष्ट्रसंघीय शिविरमा क्षति दुर्घटनावश भएको दाबी गरे।
-
-समितिमा खनालले यो आक्रमण राष्ट्रसंघीय बडापत्र र अन्तर्राष्ट्रिय कानुनको गम्भीर उल्लंघन भएको बताए। उनले भने, "शान्ति स्थापनाको जिम्मेवारी निभाइरहेका सुरक्षाकर्मीमाथि यस्तो आक्रमण कुनै पनि हालतमा स्वीकार्य हुन सक्दैन।"
-
-## घाइते र शव
-
-नेपाली सेनालाई उद्धृत गर्दै खनालले दुई जना सैनिकको घटनास्थलमै र दुई जनाको उपचारका लागि लैजाने क्रममा मृत्यु भएको बताए। घाइतेमध्ये चार जना इजरायलको अस्पतालमा र सामान्य घाइते सात जना राष्ट्रसंघीय मिसन मुख्यालयको अस्पतालमा उपचाररत छन्, र उनीहरूको अवस्था स्थिर छ।
-
-सेनाले राष्ट्रसंघीय मिसनसँग समन्वय गरेर शवलाई पूर्ण सम्मानसहित स्वदेश ल्याउने प्रक्रिया अघि बढाएको छ, तर मिति तोकिएको छैन। मारिएका सैनिकको नाम र क्षतिपूर्तिबारे अहिलेसम्म आधिकारिक जानकारी आएको छैन।
-
-नेपालले सन् १९५८ देखि राष्ट्रसंघीय शान्ति मिसनमा सैनिक पठाउँदै आएको छ। इजरायल–सिरिया युद्धविराम निगरानी गर्न UNDOF सन् १९७४ मा स्थापना भएको थियो।
+[अभिलेख तस्बिर](https://commons.wikimedia.org/wiki/File:UNflags.jpg): Valarie / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), आकार घटाइएको। यो न्युयोर्कमा रहेको राष्ट्रसंघको मुख्यालयको तस्बिर हो, भ्रमणको होइन।
