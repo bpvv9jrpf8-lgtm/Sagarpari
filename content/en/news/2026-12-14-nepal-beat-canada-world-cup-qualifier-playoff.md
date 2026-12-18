@@ -1,7 +1,7 @@
 ---
 title: "World Cup Qualifier Play-off: Nepal beat Canada by five wickets"
 date: 2026-12-14T05:10:00-05:00
-updated: 2026-12-17T00:00:00-05:00
+updated: 2026-12-18T12:05:00-05:00
 category: nepal
 summary: "Kushal Bhurtel's 91 led Nepal past Canada by five wickets for a fourth straight win at the World Cup Qualifier Play-off, keeping them second in the table."
 source: "Khabarhub — Nepal beats Canada by five wickets"
@@ -17,6 +17,8 @@ author: "SagarPari Desk"
 ne: nepal-beat-canada-world-cup-qualifier-playoff
 draft: false
 ---
+
+**Next match result:** [Nepal beat Namibia by eight runs to secure a place in the next qualifying round](/en/news/nepal-beats-namibia-cricket-world-cup-qualifier/).
 
 Nepal beat Canada by **five wickets** at the **ICC Men's Cricket World Cup Qualifier Play-off** at Tribhuvan University International Cricket Ground in Kirtipur. Playing on Monday in Nepal (Sunday night US Eastern time), Nepal chased down a target of 200 in **40 overs for the loss of five wickets**, with 10 overs to spare.
 
