@@ -1,9 +1,9 @@
 ---
-title: "Tatopani cargo crossing still shut Thursday morning"
+title: "Tatopani reopens on limited basis; one cargo container enters"
 date: 2026-12-10T23:20:00-05:00
-updated: 2026-12-18T00:10:00-05:00
+updated: 2026-12-18T12:05:00-05:00
 category: nepal
-summary: "Tatopani’s immigration chief said the Chinese side had sent no word on reopening by Dec. 17 morning. A second window is scheduled for Dec. 24–28."
+summary: "Border police told Kantipur one container crossed into Nepal on Friday. The temporary opening is not a return to regular trade."
 source: "The Kathmandu Post — Nepal pushes to reopen Tatopani border, but China remains noncommittal (Dec. 11, 2026)"
 sourceUrl: "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
 image: "/images/2026-12-16-tatopani-border-area.jpg"
@@ -12,7 +12,13 @@ imageCredit: "Archive photo: Saddam19 / Wikimedia Commons (CC BY-SA 4.0, resized
 author: SagarPari Desk
 ne: tatopani-china-noncommittal-lhasa-talks
 draft: false
+source1: "Kantipur — December 18 report, citing the Tatopani Armed Police Force border post"
+sourceUrl1: "https://ekantipur.com/business/2026/12/18/tatopani-border-crossing-opens-only-one-container-entered-throughout-the-day-36-07.html"
 ---
+
+**December 18 update:** The Tatopani crossing opened for limited trade on Friday, two days after the scheduled start. The Armed Police Force border post [told Kantipur](https://ekantipur.com/business/2026/12/18/tatopani-border-crossing-opens-only-one-container-entered-throughout-the-day-36-07.html) that one cargo container entered Nepal that day. A local trade association representative told the paper it was carrying rolls of fabric. [Naya Patrika reported](https://www.nayapatrikadaily.com/news/210840/the-gate-was-opened-but-the-container/) no containers had crossed in the first two days, citing the Tatopani customs office about the delay.
+
+The initial window was scheduled to end December 20; the second is scheduled for December 24–28. Friday’s crossing does not mean regular trade has resumed permanently.
 
 **December 17 update:** The Tatopani crossing had not reopened for regular commercial cargo by Thursday morning. Padam Raj Timalsina, the local immigration chief, told [The Kathmandu Post](https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening) that his office had received no word from the Chinese side about reopening by then. [Kantipur also reported the scheduled opening had not taken place](https://ekantipur.com/bagmati-pradesh/2026/12/17/179748217291653457.html). A separate shipment of road construction materials had been allowed through earlier; the immigration chief said it was not regular commercial trade. The announced December 24–28 window is not confirmation that cargo will move.
 

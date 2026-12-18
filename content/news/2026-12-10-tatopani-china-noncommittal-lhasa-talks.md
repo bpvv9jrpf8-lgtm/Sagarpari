@@ -1,9 +1,9 @@
 ---
-title: "तातोपानीमा बिहीबार बिहानसम्म पनि व्यापारिक ढुवानी खुलेन"
+title: "तातोपानी नाका अस्थायी रूपमा खुल्यो, शुक्रबार एउटा कन्टेनर भित्रियो"
 date: 2026-12-10T23:20:00-05:00
-updated: 2026-12-18T00:10:00-05:00
+updated: 2026-12-18T12:05:00-05:00
 category: nepal
-summary: "पुस २ को बिहानसम्म नाका खोल्ने खबर चीनबाट नआएको अध्यागमन प्रमुखले बताए। दोस्रो चरण पुस ९–१३ का लागि तोकिएको छ।"
+summary: "सीमा चौकीलाई उद्धृत गर्दै कान्तिपुरले शुक्रबार एउटा कन्टेनर नेपाल भित्रिएको जनाएको छ। नाका स्थायी रूपमा खुलेको होइन।"
 source: "The Kathmandu Post — Nepal pushes to reopen Tatopani border, but China remains noncommittal (डिसेम्बर ११, २०२६)"
 sourceUrl: "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
 image: "/images/2026-12-16-tatopani-border-area.jpg"
@@ -11,7 +11,13 @@ imageAlt: "तातोपानी नाका नजिक भोटेको
 imageCredit: "अभिलेख तस्बिर: Saddam19 / Wikimedia Commons (CC BY-SA 4.0, आकार घटाइएको)"
 author: सागरपारि डेस्क
 draft: false
+source1: "Kantipur — December 18 report, citing the Tatopani Armed Police Force border post"
+sourceUrl1: "https://ekantipur.com/business/2026/12/18/tatopani-border-crossing-opens-only-one-container-entered-throughout-the-day-36-07.html"
 ---
+
+**पुस ३ (डिसेम्बर १८) को अपडेट:** तोकिएको मितिभन्दा दुई दिनपछि शुक्रबार तातोपानी नाका व्यापारका लागि सीमित रूपमा खुल्यो। तातोपानीस्थित सशस्त्र प्रहरीको सीमा चौकीलाई उद्धृत गर्दै [कान्तिपुरले](https://ekantipur.com/business/2026/12/18/tatopani-border-crossing-opens-only-one-container-entered-throughout-the-day-36-07.html) त्यस दिन एउटा मालवाहक कन्टेनर नेपाल भित्रिएको जनाएको छ। त्यसमा रोल कपडा रहेको स्थानीय व्यवसायी संघका प्रतिनिधिले पत्रिकालाई बताए। [नयाँ पत्रिकाको रिपोर्टअनुसार](https://www.nayapatrikadaily.com/news/210840/the-gate-was-opened-but-the-container/) पहिलो दुई दिन कुनै कन्टेनर भित्रिएको थिएन। ढुवानीको तयारीका लागि पर्याप्त समय नपाएको भन्सार अधिकारीले बताएका थिए।
+
+पहिलो चरण पुस ५ (डिसेम्बर २०) सम्मका लागि तोकिएको छ। दोस्रो चरणको तालिका पुस ९–१३ (डिसेम्बर २४–२८) हो। शुक्रबार कन्टेनर आए पनि नाका स्थायी रूपमा खुलेको होइन।
 
 **पुस २ को अपडेट:** बिहीबार बिहानसम्म तातोपानी नाकाबाट नियमित व्यापारिक ढुवानी खुलेको थिएन। स्थानीय अध्यागमन प्रमुख पद्मराज तिमल्सिनाले त्यतिबेलासम्म नाका खोल्ने खबर चिनियाँ पक्षबाट नआएको [द काठमाडौं पोस्टलाई बताए](https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening)। [कान्तिपुरले पनि तोकिएको समयमा नाका नखुलेको जनाएको छ](https://ekantipur.com/bagmati-pradesh/2026/12/17/179748217291653457.html)। यसअघि सडक निर्माण सामग्री बोकेका गाडी भित्रिएको भए पनि त्यो नियमित व्यापारिक ढुवानी नभएको तिमल्सिनाले बताए। पुस ९–१३ को तालिका सार्वजनिक भए पनि त्यस बेला गाडी जाँचपास हुने पुष्टि होइन।
 
