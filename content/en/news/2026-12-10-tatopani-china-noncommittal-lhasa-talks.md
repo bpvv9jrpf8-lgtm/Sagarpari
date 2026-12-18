@@ -1,9 +1,9 @@
 ---
-title: "Tatopani border: Customs expects cargo clearance Dec. 17"
+title: "Tatopani cargo crossing still shut Thursday morning"
 date: 2026-12-10T23:20:00-05:00
-updated: 2026-12-16T12:02:07-05:00
+updated: 2026-12-18T00:10:00-05:00
 category: nepal
-summary: "Nepal announced two temporary opening windows. Customs expects vehicle clearance Dec. 17 after none passed on Dec. 16."
+summary: "Tatopani’s immigration chief said the Chinese side had sent no word on reopening by Dec. 17 morning. A second window is scheduled for Dec. 24–28."
 source: "The Kathmandu Post — Nepal pushes to reopen Tatopani border, but China remains noncommittal (Dec. 11, 2026)"
 sourceUrl: "https://kathmandupost.com/national/2026/12/11/nepal-pushes-to-reopen-tatopani-border-but-china-remains-noncommittal"
 image: "/images/2026-12-16-tatopani-border-area.jpg"
@@ -14,9 +14,11 @@ ne: tatopani-china-noncommittal-lhasa-talks
 draft: false
 ---
 
+**December 17 update:** The Tatopani crossing had not reopened for regular commercial cargo by Thursday morning. Padam Raj Timalsina, the local immigration chief, told [The Kathmandu Post](https://kathmandupost.com/national/2026/12/17/tatopani-border-crossing-remains-shut-despite-scheduled-reopening) that his office had received no word from the Chinese side about reopening by then. [Kantipur also reported the scheduled opening had not taken place](https://ekantipur.com/bagmati-pradesh/2026/12/17/179748217291653457.html). A separate shipment of road construction materials had been allowed through earlier; the immigration chief said it was not regular commercial trade. The announced December 24–28 window is not confirmation that cargo will move.
+
 Nepal’s Foreign Ministry relayed two temporary operating windows for the Tatopani–Zhangmu crossing: **December 16–20** and **December 24–28**. The dates come from the Chinese Embassy, according to the [ministry letter quoted by Naya Patrika](https://www.nayapatrikadaily.com/news/210659/china-will-open-the-tatopani-border-crossing/) and [reported by Onlinekhabar](https://www.onlinekhabar.com/2026/12/2078061/tatopani-border-crossing-to-open-temporarily-from-today).
 
-The planned start did not bring any vehicles through customs on December 16. [Nepal News reported, citing Tatopani customs officials](https://english.nepalnews.com/s/nation/tatopani-border-point-to-resume-operations-from-thursday/), that their counterparts in Nyalam said vehicle clearance would begin Thursday, December 17. That is the expected start, not confirmation that trucks have crossed. The second window remains the one originally announced. Neither window is a permanent reopening.
+The planned start did not bring any vehicles through customs on December 16. [Nepal News reported, citing Tatopani customs officials](https://english.nepalnews.com/s/nation/tatopani-border-point-to-resume-operations-from-thursday/), that their counterparts in Nyalam said vehicle clearance would begin Thursday, December 17. That was the expectation at the time, not confirmation that trucks had crossed. Neither window is a permanent reopening.
 
 ## Earlier talks in Lhasa
 
