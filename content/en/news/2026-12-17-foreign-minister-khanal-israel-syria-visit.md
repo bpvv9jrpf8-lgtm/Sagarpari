@@ -1,13 +1,13 @@
 ---
-title: "Nepal confirms Khanal’s visit to Syria and Israel"
+title: "Nepal and Syria call for UN-led inquiry into peacekeeper deaths"
 date: 2026-12-17T03:20:00-05:00
-updated: 2026-12-18T04:06:00-05:00
+updated: 2026-12-19T12:00:00-05:00
 category: nepal
-summary: "Foreign Minister Shisir Khanal will lead a delegation and meet injured Nepali peacekeepers. Nepal’s Foreign Ministry expects him back Dec. 23."
-source: "Nepal Ministry of Foreign Affairs — December 18 visit announcement"
-sourceUrl: "https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/"
-source1: "Reuters — Confirmed delegation to Syria and Israel"
-sourceUrl1: "https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/"
+summary: "Nepal and Syria’s foreign ministers called in Damascus for an independent UN-led inquiry into the deaths of Nepali peacekeepers."
+source: "Joint press conference in Damascus"
+sourceUrl: "https://www.youtube.com/watch?v=sd_3oEQneA4"
+source1: "Reuters — December 19 reporting from Damascus"
+sourceUrl1: "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/"
 image: "/images/2026-12-18-un-headquarters-archive.jpg"
 imageAlt: "Flags outside UN headquarters in New York"
 imageCredit: "Archive photo: Valarie / Wikimedia Commons (CC BY 3.0, resized)"
@@ -16,10 +16,14 @@ ne: foreign-minister-khanal-israel-syria-visit
 draft: false
 ---
 
-Nepal’s Foreign Ministry has confirmed that Foreign Minister Shisir Khanal will lead a delegation to Syria and Israel following the deaths of four Nepali UN peacekeepers in Syria. In its [December 18 announcement](https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/), the ministry said the delegation was due to leave Friday and Khanal was expected back in Kathmandu on December 23. [Reuters also reported the itinerary](https://www.reuters.com/world/asia-pacific/nepalis-protest-israeli-embassy-against-strike-that-killed-peacekeepers-2026-12-18/).
+Nepal and Syria called for an independent, United Nations-led inquiry into the deaths of four Nepali peacekeepers in Syria. Nepal’s foreign minister, Shisir Khanal, and his Syrian counterpart, Asaad al-Shaibani, made the request at a [joint press conference](https://www.youtube.com/watch?v=sd_3oEQneA4) following their Dec. 19 meeting in Damascus.
 
-The ministry said Khanal would meet senior officials in both countries, visit the UN Disengagement Observer Force (UNDOF) and see injured Nepali peacekeepers receiving treatment in Syria and Israel. The announcement named the prime minister’s information and communications technology adviser, Bibek Mishra, and Nepal’s ambassador-designate to Israel, Suresh Kumar Karna, as members of the delegation.
+Khanal said Nepal welcomed Israel’s commitment to investigate but wanted the United Nations to lead an independent inquiry. [Reuters reported](https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/) that al-Shaibani called for coordination with Damascus and said Syria was ready to provide help.
 
-The UN mission has [opened its own inquiry](/en/news/four-nepali-peacekeepers-killed-army-probe/). The visit is separate from that investigation.
+## What is already under investigation?
 
-[Archive photo](https://commons.wikimedia.org/wiki/File:UNflags.jpg): Valarie / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized. The photo shows UN headquarters in New York, not the visit.
+The United Nations Disengagement Observer Force [had already opened its own inquiry](/en/news/four-nepali-peacekeepers-killed-army-probe/). Israel also said it had launched a separate investigation. The ministers called for an independent investigation led by the UN. They did not announce findings at the press conference.
+
+[Nepal’s Foreign Ministry](https://www.mofa.gov.np/content/1948/press-release-fm-visit-to-syria-and-israel/) had said the delegation planned to meet officials in both countries, visit the peacekeeping mission and meet wounded Nepali peacekeepers. Its announced schedule has Khanal returning to Kathmandu on Dec. 23.
+
+[Archive photo](https://commons.wikimedia.org/wiki/File:UNflags.jpg): Valarie / Wikimedia Commons, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized. It shows UN headquarters in New York, not the Damascus meeting.
