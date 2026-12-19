@@ -1,11 +1,13 @@
 ---
 title: "Federal offices close Dec. 24: what it means for USCIS appointments"
 date: 2026-12-12T21:10-05:00
-updated: 2026-12-12T23:57:01-05:00
+updated: 2026-12-19T15:58:54-05:00
 category: immigration
-summary: "A Trump order closes federal agencies on Dec. 24, 2026. If you have a USCIS, immigration court or consulate appointment that day, watch for notices."
+summary: "The U.S. Embassy in Kathmandu pauses routine services Dec. 23–25 and Dec. 30–Jan. 1. U.S. federal offices close Dec. 24."
 source: "The White House: Executive order closing federal agencies on December 24, 2026"
 sourceUrl: "https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/"
+source1: "U.S. Embassy Kathmandu: Holiday hours"
+sourceUrl1: "https://np.usembassy.gov/routine-message-u-s-embassy-nepal-holiday-hours/"
 image: "/images/2026-12-12-federal-offices-closed-december-24.png"
 imageAlt: "Illustration of a government building with a wreath on the door and a calendar with one date checked"
 imageCredit: "Illustration: SagarPari graphic"
@@ -17,6 +19,14 @@ draft: false
 President Donald Trump has ordered all federal executive departments and agencies closed on **Thursday, December 24, 2026**, the day before Christmas. The [executive order published by the White House](https://www.whitehouse.gov/presidential-actions/2026/12/providing-for-the-closing-of-executive-departments-and-agencies-of-the-federal-government-on-december-24-2026/) is dated December 11.
 
 Christmas Day, Friday, December 25, is already a federal holiday, so most federal employees will get four days off in a row, Thursday through Sunday.
+
+## U.S. Embassy holiday hours in Kathmandu
+
+Under the [embassy’s December 18 notice](https://np.usembassy.gov/routine-message-u-s-embassy-nepal-holiday-hours/), routine consular services in Kathmandu will not be available **December 23–25, 2026**, or **December 30, 2026, through January 1, 2027**. Routine services will be available on **December 21, 22, 28 and 29**.
+
+The embassy says it will contact people to reschedule routine appointments that fall on closure dates, including passport and notarial appointments. The notice does not give a separate schedule for visa interviews. If you have a visa appointment, check the [embassy’s visa page](https://np.usembassy.gov/visas/) and your appointment notices.
+
+Emergency services for U.S. citizens in Nepal will remain available. The embassy’s local emergency number is **+977-1-423-4000**.
 
 ## What the order says
 
