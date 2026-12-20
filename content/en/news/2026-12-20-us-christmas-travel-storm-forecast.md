@@ -1,6 +1,7 @@
 ---
 title: "Pre-Christmas storm could disrupt travel across the eastern U.S."
 date: 2026-12-20T08:03:05-05:00
+updated: 2026-12-20T11:59:38-05:00
 category: community
 ne: us-christmas-travel-storm-forecast
 summary: "Rain and gusty winds could affect East Coast travel Dec. 23–24, while parts of the Midwest may see snow. Check flights and roads before leaving."
@@ -28,7 +29,11 @@ A storm forecast does not mean specific flights have been canceled. Even if the 
 ## What to check before leaving
 
 - **Flying:** Look up your flight in your airline’s app or website before heading to the airport. The [FAA’s airport status page](https://nasstatus.faa.gov/) shows airport-wide disruptions and major delay programs.
-- **Driving:** Check the [local forecast](https://www.weather.gov/) and state road reports for your departure point, destination and locations along the route. Don’t drive through flooded roads.
+- **Driving:** Check the [local forecast](https://www.weather.gov/) and state road reports for your departure point, destination and locations along the route. For New York and New Jersey, check [511NY](https://511ny.org/) and [511NJ](https://511nj.org/) for current road conditions. Don’t drive through flooded roads.
 - **Timing:** Check the forecast again closer to departure. It flags a risk, not a fixed schedule of delays or closures.
+
+## If your airline cancels or significantly changes your flight
+
+Under [U.S. Department of Transportation rules](https://www.transportation.gov/individuals/aviation-consumer-protection/refunds), you’re entitled to a ticket refund when an airline cancels or significantly changes a flight within, to or from the U.S. and you do not take the changed or alternative flight or accept a voucher, credit or other compensation. This applies even when weather causes the disruption. Canceling on your own because of a forecast, when the flight is not canceled or significantly changed, does not trigger that same right. If you bought the ticket through a third party, contact the ticket seller.
 
 [Cover photo source and license](https://commons.wikimedia.org/wiki/File:Airport_snow_removal.JPG)
