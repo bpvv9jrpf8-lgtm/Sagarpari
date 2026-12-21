@@ -1,7 +1,7 @@
 ---
 title: "HealthCare.gov extends Jan. 1 coverage deadline to Dec. 22"
 date: 2026-10-18T06:30:00-04:00
-updated: 2026-12-17T00:00:00-05:00
+updated: 2026-12-20T23:58:37-05:00
 category: money
 summary: "The federal Marketplace extended the deadline for January 1 coverage by a week. State-run Marketplace deadlines can differ."
 source: "HealthCare.gov"
@@ -22,7 +22,7 @@ This applies to the federal Marketplace, not automatically to states that operat
 
 ## January 1 coverage: Federal, New York and New Jersey deadlines
 
-- **HealthCare.gov:** Choose a plan by **December 22** for January 1 coverage. Its 2027 enrollment notice lists **January 31** as the overall close, separate from the January 1 coverage cutoff.
+- **HealthCare.gov:** Choose and enroll in a plan by **December 22** for January 1 coverage. The [CMS bulletin](https://content.govdelivery.com/accounts/USCMSHIM/bulletins/4367295) gives the exact cutoff as **5 a.m. Eastern on December 23**. If you miss it, federal open enrollment continues through **January 31** for coverage starting **February 1**.
 - **[NY State of Health](https://press.health.ny.gov/node/96):** The January 1 coverage cutoff was **December 15**. [NYC Health](https://www.nyc.gov/site/doh/health/health-topics/health-insurance.page) lists open enrollment through **January 31** for Qualified Health Plans. New York City residents can call **866-467-8733** for free enrollment help.
 - **[Get Covered New Jersey](https://www.nj.gov/getcoverednj/getstarted/new/):** Choose by **December 31** for January 1 coverage. The overall deadline is **January 31**.
 
