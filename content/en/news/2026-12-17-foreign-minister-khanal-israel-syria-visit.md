@@ -1,9 +1,9 @@
 ---
-title: "Nepal and Syria call for UN-led inquiry into peacekeeper deaths"
+title: "Herzog says Israel took responsibility for Nepali peacekeepers’ deaths"
 date: 2026-12-17T03:20:00-05:00
-updated: 2026-12-20T12:01:53-05:00
+updated: 2026-12-21T16:00:00-05:00
 category: nepal
-summary: "Nepal and Syria’s foreign ministers called in Damascus for an independent UN-led inquiry into the deaths of Nepali peacekeepers."
+summary: "Israeli President Isaac Herzog told Nepal’s foreign minister that Israel took responsibility. Jordan joined calls for an independent investigation."
 source: "Joint press conference in Damascus"
 sourceUrl: "https://www.youtube.com/watch?v=sd_3oEQneA4"
 source1: "Reuters — December 19 reporting from Damascus"
@@ -19,6 +19,12 @@ author: SagarPari Desk
 ne: foreign-minister-khanal-israel-syria-visit
 draft: false
 ---
+
+## December 21: What Israel and Jordan said
+
+Israeli President Isaac Herzog told Nepali Foreign Minister Shisir Khanal in Jerusalem that Israel had taken full responsibility for the incident and that an investigation was underway. Herzog offered condolences to Nepal and the bereaved families, according to [The Times of Israel, citing the president’s office](https://www.timesofisrael.com/liveblog_entry/herzog-meets-nepal-fm-says-israel-takes-full-responsibility-for-erroneous-killing-of-4-un-peacekeepers/), and [separate coverage with footage of the meeting](https://www.jfeed.com/news-israel/herzog-nepal-foreign-minister-peacekeepers). Khanal called for a thorough investigation and emphasized the safety of Nepali personnel serving with the UN.
+
+Khanal also met Jordanian Foreign Minister Ayman Safadi in Amman during the trip. According to [the Jordan News Agency’s December 21 account](https://petra.gov.jo/cp/index.php/en/news/%C2%A0fm-nepali-counterpart-discuss-israeli-strike-on-un-position-in-southern-syria), both ministers called for an independent international investigation and accountability. Herzog’s statement is not a finding of an investigation. The accounts of the meetings did not announce a separate independent inquiry of the kind Nepal requested.
 
 Nepal and Syria called for an independent, United Nations-led inquiry into the deaths of four Nepali peacekeepers in Syria. Nepal’s foreign minister, Shisir Khanal, and his Syrian counterpart, Asaad al-Shaibani, made the request at a [joint press conference](https://www.youtube.com/watch?v=sd_3oEQneA4) following their Dec. 19 meeting in Damascus.
 
