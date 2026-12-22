@@ -1,10 +1,10 @@
 ---
 title: "Court sets March deadline for visas stalled by 75-country pause"
 date: 2026-12-10T00:01:00-05:00
-updated: 2026-12-19T20:04:06-05:00
+updated: 2026-12-21T20:00:00-05:00
 category: immigration
 ne: 75-country-visa-pause-court-march-deadline
-summary: "The U.S. asked an appeals court to clarify whether an earlier stay covers the March 19 order on visa applications stalled by the former 75-country policy."
+summary: "Both sides asked to delay the first report on stalled immigrant visas to Jan. 4. Their request does not change the March 19 order."
 source: "U.S. District Court for the Southern District of New York: Dec. 9 order (ECF 150)"
 sourceUrl: "https://media.nilc.org/2026/12/ECF-150.pdf"
 source1: "U.S. Department of State: immigrant visa notice and list of countries"
@@ -23,6 +23,12 @@ draft: false
 **NEW YORK.** A federal judge has set a deadline for the U.S. State Department to address immigrant visa applications stalled by a former policy covering Nepal and 74 other countries. In a Dec. 9 order, U.S. District Judge Jeannette A. Vargas told the department to take all reasonable steps to decide the affected applications by March 19, 2027.
 
 Nepal was on the State Department's list when the pause began in January 2026. The court struck down the policy on Aug. 21, and the department's public notice says the pause is no longer in effect. Wednesday's order deals with older applications that still lack a final decision. An appeal of the August ruling remains pending.
+
+## Both sides ask to delay the first progress report
+
+In a [joint request filed Dec. 19 (ECF 167)](https://storage.courtlistener.com/recap/gov.uscourts.nysd.657161/gov.uscourts.nysd.657161.167.0.pdf), the government and plaintiffs asked the district court to excuse the reports due Dec. 21 and 28 and start weekly reporting on Jan. 4, 2027. The letter says the government also withdrew its request for the appeals court to act by Dec. 21. It did not withdraw the underlying motion.
+
+As of the evening of Dec. 21, SagarPari had not confirmed a public order granting the extension. Jan. 4 is the requested date, not a new confirmed deadline. The joint request concerns the reporting schedule only. It does not change the March 19 deadline or reinstate the old visa pause.
 
 ## Dec. 18: What the government asked the appeals court to do
 
@@ -46,6 +52,6 @@ March 19 is the deadline directed at the department, not a filing deadline for a
 
 According to government figures cited in the order, 44,274 applications worldwide were refused solely because of the pause. As of Dec. 3, the department had reconsidered 6,106; 3,932 were approved for visa issuance and 2,174 were listed as refused. These figures cover all affected countries, not Nepal alone.
 
-The department must file weekly progress reports starting Dec. 21, showing how many cases were reconsidered, approved for issuance or refused since the previous report.
+The weekly reports are to show how many cases have been reconsidered, approved for visa issuance or refused since the previous report.
 
 *This story is for general information and is not legal advice. Consult an immigration attorney or accredited representative about your own case.*
