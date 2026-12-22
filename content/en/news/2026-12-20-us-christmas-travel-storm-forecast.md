@@ -1,10 +1,10 @@
 ---
 title: "Pre-Christmas storm could disrupt travel across the eastern U.S."
 date: 2026-12-20T08:03:05-05:00
-updated: 2026-12-20T11:59:38-05:00
+updated: 2026-12-21T20:00:00-05:00
 category: community
 ne: us-christmas-travel-storm-forecast
-summary: "Rain and gusty winds could affect East Coast travel Dec. 23–24, while parts of the Midwest may see snow. Check flights and roads before leaving."
+summary: "Delta and American issued weather waivers for eligible Dec. 23–24 flights, including trips through JFK, LaGuardia and Newark."
 source: "NOAA Weather Prediction Center"
 sourceUrl: "https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdepd&lv=true"
 source1: "National Weather Service New York"
@@ -17,6 +17,14 @@ imageCredit: "Archive photo, 2014: MarkBuckawicki / Wikimedia Commons (CC0 1.0)"
 author: SagarPari Desk
 draft: false
 ---
+
+## December 21 update: Delta and American issue rebooking waivers
+
+[Delta’s advisory](https://www.delta.com/us/en/advisories/weather-alerts/northeast-mid-atlantic-severe-weather) covers eligible tickets issued on or before Dec. 21 for travel on Dec. 23 or 24 to, from or through listed airports. The list includes New York’s JFK and LaGuardia (LGA) and Newark, New Jersey (EWR).
+
+To avoid a fare difference, change the booking by **Dec. 27** and depart by that date in the same cabin as the original ticket. Changing the origin or destination may cost more. Check your itinerary under **My Trips** in the Delta app or on its website.
+
+[American Airlines](https://www.aa.com/web/i18n/travel-info/travel-alerts.html) has a separate waiver that also lists all three airports. Eligible Dec. 23–24 trips booked by Dec. 20 can be changed once by **Dec. 24** for travel from Dec. 22 through Dec. 27. Keep the original origin and destination cities; changing cabins can cost more. Check your booking on American’s website or app. A waiver is not a flight cancellation notice.
 
 If you’re traveling in the U.S. before Christmas, keep an eye on the forecast for December 23 and 24. The [Weather Prediction Center](https://www.wpc.ncep.noaa.gov/discussions/hpcdiscussions.php?disc=pmdepd&lv=true) says a large storm system could bring rain and gusty winds to the eastern seaboard from late Wednesday into Thursday. Parts of the northern Plains, upper Midwest and Great Lakes could see snow.
 
