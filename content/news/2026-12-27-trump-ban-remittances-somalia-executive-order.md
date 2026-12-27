@@ -9,7 +9,7 @@ source1: "PolicyQuant — Trump Says He Will Ban U.S. Money Transfers to Somalia
 sourceUrl1: "https://policyquant.com/news/trump-says-he-will-ban-us-money-transfers-somalia-executive-order-2026/"
 image: "/images/trump-somalia-remittance-ban.png"
 imageAlt: "ह्वाइट हाउसमा मन्त्रिपरिषद् बैठकमा राष्ट्रपति डोनाल्ड ट्रम्प (अभिलेख तस्बिर)"
-imageCredit: "अभिलेख तस्बिर: Molly Riley, The White House, Wikimedia Commons (आकार मिलाइएको)"
+imageCredit: "अभिलेख तस्बिर: Abe McNatt, The White House, Wikimedia Commons (आकार मिलाइएको)"
 author: "सागरपारि डेस्क"
 draft: false
 ---
